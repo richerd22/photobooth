@@ -1,0 +1,136 @@
+{
+ "title": "The Photo Booth: how it works, who invented it and who's saving it",
+ "description": "An independent, cited guide to the photo booth: the 1925 Photomaton, how a chemical booth develops a strip with no film, why there are four poses, passport rules, Warhol, purikura, Korean four-cut shops, and the last few hundred analog booths.",
+ "faq": [
+  {
+   "q": "Who invented the photo booth?",
+   "a": "Anatol Josepho, a Siberian immigrant, opened the first Photomaton on Broadway in New York in September 1925. Coin-operated photo machines had existed since 1889 but needed an attendant."
+  },
+  {
+   "q": "How does an old photo booth work?",
+   "a": "It exposes four frames straight onto photographic paper, then a mechanical arm dips the strip through tanks of developer, bleach, clearing bath, toner and water. There is no film and no negative."
+  },
+  {
+   "q": "How many analog photo booths are left?",
+   "a": "Estimates run from fewer than 200 to about 300 worldwide."
+  },
+  {
+   "q": "Why does a photo booth take four pictures?",
+   "a": "The first booths took eight. A 1930s competitor cut it to four, and that became the standard."
+  },
+  {
+   "q": "Why can't you smile in a passport photo?",
+   "a": "The photo has to be matched by face-recognition systems. Britain has required a neutral expression since 2004."
+  },
+  {
+   "q": "What is purikura?",
+   "a": "A Japanese photo sticker booth, first sold as Print Club in 1995. There were about 45,000 in Japan by late 1997."
+  }
+ ],
+ "titles": {
+  "before": "The first photo booths: Enjalbert, the Bosco and the tintype",
+  "photomaton": "Who invented the photo booth? Anatol Josepho's Photomaton, 1925",
+  "inside": "How an analog photo booth works: paper, tanks and no film",
+  "strip": "Why photo booths take four pictures, and who built the booths",
+  "passport": "Passport photo booths: the rules and why you can't smile",
+  "art": "Photo booth art: the Surrealists, Warhol and museum shows",
+  "purikura": "Purikura: the Japanese photo sticker booth, from 1995 to now",
+  "digital": "Wedding photo booths, 360 booths and Korea's four-cut shops",
+  "saving": "How many analog photo booths are left, and who's saving them",
+  "keeping": "How long photo booth strips last, and how to store them",
+  "odd": "Amelie's photo booth story, mug shots and other oddities"
+ },
+ "noticed": [
+  [
+   "It came out wet",
+   "/inside/#why-does-the-strip-come-out-wet"
+  ],
+  [
+   "Why are mine brown?",
+   "/inside/#why-do-photo-booth-pictures-look-brownish"
+  ],
+  [
+   "There's no negative?",
+   "/inside/#is-there-film-in-a-photo-booth"
+  ],
+  [
+   "It took forever",
+   "/inside/#how-long-does-a-photo-booth-take"
+  ],
+  [
+   "Why four?",
+   "/strip/#why-does-a-photo-booth-take-four-pictures"
+  ],
+  [
+   "I wasn't allowed to smile",
+   "/passport/#why-can-t-you-smile-in-a-passport-photo"
+  ],
+  [
+   "The booth gave me a code",
+   "/passport/#what-is-a-photo-code"
+  ],
+  [
+   "Warhol used these?",
+   "/art/#what-did-andy-warhol-do-with-photo-booths"
+  ],
+  [
+   "It printed stickers and made my eyes huge",
+   "/purikura/#what-is-purikura"
+  ],
+  [
+   "A whole shop of photo booths",
+   "/digital/#what-is-a-four-cut-photo"
+  ],
+  [
+   "One at every wedding",
+   "/digital/#why-is-there-a-photo-booth-at-every-wedding"
+  ],
+  [
+   "The old one at the bar says $5",
+   "/saving/#what-does-it-cost-to-use-an-analog-photo-booth"
+  ],
+  [
+   "The paper comes from Russia?",
+   "/saving/#why-does-photo-booth-paper-come-from-russia"
+  ],
+  [
+   "My old strip is fading",
+   "/keeping/#how-long-do-photo-booth-pictures-last"
+  ],
+  [
+   "A man in every torn-up photo",
+   "/odd/#is-the-photo-booth-story-in-am-lie-true"
+  ],
+  [
+   "He sold it for a million dollars",
+   "/photomaton/#how-much-did-josepho-sell-the-photo-booth-for"
+  ],
+  [
+   "A portrait on a piece of tin",
+   "/before/#when-was-the-first-photo-booth"
+  ],
+  [
+   "Where's the nearest real one?",
+   "/saving/#where-can-you-find-one"
+  ]
+ ],
+ "aliases": {
+  "why-does-the-strip-come-out-wet": "damp sticky smell chemicals dripping",
+  "why-do-photo-booth-pictures-look-brownish": "sepia brown tone warm color",
+  "is-there-film-in-a-photo-booth": "negative copy reprint duplicate film unique one of a kind",
+  "how-long-does-a-photo-booth-take": "slow minutes wait time",
+  "how-does-an-old-photo-booth-work": "mechanism inside analog chemical vintage develops process",
+  "why-does-a-photo-booth-take-four-pictures": "four four 4 poses frames strip number why four",
+  "why-can-t-you-smile-in-a-passport-photo": "neutral expression id rules rejected",
+  "what-is-purikura": "japan japanese sticker print club kawaii",
+  "what-is-a-four-cut-photo": "korea korean life4cuts photoism necut insaeng",
+  "how-many-analog-photo-booths-are-left": "rare remaining count vintage real",
+  "where-can-you-find-one": "near me locator directory map find analog",
+  "how-long-do-photo-booth-pictures-last": "fade fading yellow old lifespan archival",
+  "how-should-you-store-photo-booth-strips": "keep preserve protect album frame laminate",
+  "who-invented-the-photo-booth": "inventor first photomaton josepho history",
+  "is-the-photo-booth-story-in-am-lie-true": "amelie torn photos album nino folco movie",
+  "why-is-there-a-photo-booth-at-every-wedding": "rental hire party event cost",
+  "has-a-photo-booth-ever-caught-a-criminal": "mugshot mugshots mug shot police prison crime"
+ }
+}

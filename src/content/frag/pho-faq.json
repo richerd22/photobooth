@@ -1,0 +1,52 @@
+[
+ {
+  "q": "Who invented the photo booth?",
+  "a": "Anatol Josepho, a Siberian immigrant, opened the first Photomaton on Broadway in New York in September 1925. Coin-operated photo machines had existed since 1889 but needed an attendant.",
+  "section": "photomaton"
+ },
+ {
+  "q": "How does an old photo booth work?",
+  "a": "It exposes four frames straight onto photographic paper, then a mechanical arm dips the strip through tanks of developer, bleach, clearing bath, toner and water. There is no film and no negative.",
+  "section": "inside"
+ },
+ {
+  "q": "How many analog photo booths are left?",
+  "a": "Estimates run from fewer than 200 to about 300 worldwide.",
+  "section": "saving"
+ },
+ {
+  "q": "Why does a photo booth take four pictures?",
+  "a": "The first booths took eight. A 1930s competitor cut it to four, and that became the standard.",
+  "section": "strip"
+ },
+ {
+  "q": "Why can't you smile in a passport photo?",
+  "a": "The photo has to be matched by face-recognition systems. Britain has required a neutral expression since 2004.",
+  "section": "passport"
+ },
+ {
+  "q": "What is purikura?",
+  "a": "A Japanese photo sticker booth, first sold as Print Club in 1995. There were about 45,000 in Japan by late 1997.",
+  "section": "purikura"
+ },
+ {
+  "q": "How long do photo booth strips last?",
+  "a": "A black-and-white chemical strip is a silver photograph and can last for generations if kept dry and dark. Color strips from digital booths are dye prints and fade faster in light.",
+  "section": "keeping"
+ },
+ {
+  "q": "Why do photo booth strips come out wet?",
+  "a": "In a chemical booth the last step is a water rinse, and the strip is only partly dried before it reaches the slot.",
+  "section": "inside"
+ },
+ {
+  "q": "Is there film in a photo booth?",
+  "a": "No. A chemical booth uses direct positive paper. The strip in your hand is the piece of paper that was in the camera.",
+  "section": "inside"
+ },
+ {
+  "q": "What is a four-cut photo?",
+  "a": "A Korean four-frame photo strip from a self-service studio. The first brand, Life Four Cuts, started in 2017.",
+  "section": "digital"
+ }
+]

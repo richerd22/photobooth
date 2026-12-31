@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Everything on one page | The Photo Booth</title><meta name="description" content="The whole field guide to photo booths on one page, with every source."><link rel="canonical" href="https://photobooth.cold.fyi/all/"><meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0f3b3a"><meta property="og:type" content="article"><meta property="og:site_name" content="cold.fyi">
+<meta property="og:title" content="Everything on one page | The Photo Booth"><meta property="og:description" content="The whole field guide to photo booths on one page, with every source."><meta property="og:url" content="https://photobooth.cold.fyi/all/">
+<meta property="og:image" content="https://photobooth.cold.fyi/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="preload" href="/fonts/abril-fatface-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('photobooth-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>@font-face{font-family:'Abril Fatface';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/abril-fatface-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/source-serif-4-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}/* The Photo Booth: sea-green enamel, a red pleated curtain, a lit PHOTOS sign. Chapter numbers are frames; the short version is a print with a border. The hub's instrument takes four poses and develops the strip tank by tank. */
+:root{
+  color-scheme:light;
+  --bg:#f4efe2; --paper:#fffaf0; --paper2:#d9e6e1; --ink:#1c1a17; --muted:#5c5a54; --line:rgba(28,26,23,.2); --beam:#c8281e; --beam-ink:#fff8e8; --red:#c8281e; --blue:#17605c; --link:#17605c; --hl:#ffd23f; --glow:rgba(0,0,0,0); --case:#0f3b3a; --case2:#1f6f6b; --etch:#cfe3de; --gold:#c8281e;
+  --f-display:"Abril Fatface","Bodoni 72",Didot,Georgia,serif; --f-body:"Source Serif 4","Iowan Old Style",Georgia,serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --measure:66ch;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --bg:#0c1716; --paper:#132523; --paper2:#1c3a37; --ink:#f4efe2; --muted:#b5c9c4; --line:rgba(244,239,226,.18); --beam:#ffd23f; --beam-ink:#16211f; --red:#ff7a66; --blue:#6fd3c7; --link:#6fd3c7; --hl:#6b560f; --glow:rgba(255,210,63,.3); --case:#071110; --case2:#1c3a37; --etch:#cfe3de; --gold:#ffd23f}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#0c1716; --paper:#132523; --paper2:#1c3a37; --ink:#f4efe2; --muted:#b5c9c4; --line:rgba(244,239,226,.18); --beam:#ffd23f; --beam-ink:#16211f; --red:#ff7a66; --blue:#6fd3c7; --link:#6fd3c7; --hl:#6b560f; --glow:rgba(255,210,63,.3); --case:#071110; --case2:#1c3a37; --etch:#cfe3de; --gold:#ffd23f}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.14rem/1.62 var(--f-body)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--beam);outline-offset:2px;border-radius:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--paper);padding:.5rem 1rem;z-index:9}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--beam);box-shadow:0 0 10px var(--glow);z-index:20}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem max(16px,env(safe-area-inset-right,0px)) .8rem max(16px,env(safe-area-inset-left,0px));
+  font:600 .74rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;background:var(--case);color:#f0e9dc;border-bottom:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.mast a{color:#f0e9dc;text-decoration:none}.mast .sep{margin:0 .5rem;color:#6d655a}.mast .nm{color:var(--beam)}
+.theme-btn{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;background:transparent;color:#f0e9dc;border:1px solid rgba(230,235,238,.35);border-radius:3px;padding:.5rem .7rem;cursor:pointer}
+
+/* hero: the dome and the console */
+.hero{padding:clamp(1.5rem,5vw,3.6rem) max(16px,env(safe-area-inset-right,0px)) 2.4rem max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line);overflow:hidden}
+.hero-in{max-width:78rem;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3.2rem);align-items:center}
+.kicker,.k{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 .9rem}
+.title{font:400 clamp(3.3rem,8.4vw,7.2rem)/.94 var(--f-display);letter-spacing:-.015em;text-transform:none;margin:0 0 1.4rem;max-width:min-content}
+@keyframes fire{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.dek{font:italic 400 clamp(1.2rem,2.4vw,1.5rem)/1.38 var(--f-body);max-width:33rem;margin:0 0 1rem}
+.stats{font:400 .78rem/1.7 var(--f-mono);color:var(--muted)}.stats b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.cta a{font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:.85rem 1rem}
+.cta a.primary{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+
+/* contents: the cue list */
+.back{max-width:78rem;margin:2.5rem auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.tracks{background:var(--case);color:var(--etch);border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:clamp(1rem,2.6vw,1.6rem)}
+.tracks .sl{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0 0 .7rem}
+.tracks ol{list-style:none;margin:0;padding:0}
+.back .tracks ol{columns:22rem;column-gap:2.4rem}
+.tracks li{break-inside:avoid}
+.tracks li.part{padding:1rem 0 .5rem;font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);border-top:1px solid color-mix(in srgb,var(--beam) 35%,transparent);margin-top:.4rem}
+.tracks li a{display:grid;grid-template-columns:2.3rem 1fr auto;gap:.6rem;align-items:baseline;padding:.45rem 0;border-bottom:1px solid rgba(230,235,238,.09);text-decoration:none;color:var(--etch)}
+.tracks .tn{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tracks .tt{font:400 1rem/1.25 var(--f-body);color:#f0e9dc}
+.tracks .td{font:400 .68rem/1 var(--f-mono);color:#6f7a86}
+.tracks li a:hover .tt{color:#fff}.tracks li a.on{background:var(--beam);border-radius:3px;padding-left:.5rem;padding-right:.5rem;border-color:transparent}
+.tracks li a.on .tt,.tracks li a.on .tn,.tracks li a.on .td{color:var(--beam-ink)}
+
+/* lede, paths */
+.col{max-width:var(--measure);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));min-width:0;overflow-wrap:anywhere}
+.lede{font-size:1.22rem;padding-top:2rem}.lede p:first-of-type::first-letter{font:400 3.2em/.85 var(--f-display);float:left;margin:.1em .14em 0 0;color:var(--beam)}
+.paths{max-width:78rem;margin:0 auto 3rem;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.paths h2{font:400 1.8rem/1.15 var(--f-display);text-transform:none}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+.path{background:var(--paper);border:1px solid var(--line);border-top:2px solid var(--beam);border-radius:6px;padding:1.1rem 1.2rem 1.2rem}
+.path b{font:400 1.3rem/1.2 var(--f-display);text-transform:none;display:block;margin-bottom:.4rem}.path p{font-size:1rem;margin:.2rem 0 .6rem}
+.path a{font:600 .74rem/1.9 var(--f-mono);margin-right:.5rem}
+
+/* sections */
+.layout{display:grid;grid-template-columns:19rem minmax(0,1fr);gap:2rem;max-width:84rem;margin:0 auto;padding-top:1.4rem}
+.layout>.col{width:100%}.layout>.col.wide{max-width:66rem}.col.wide h1{max-width:22ch}
+.layout>.tracks{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;margin-left:max(16px,env(safe-area-inset-left,0px));font-size:.95rem}
+.layout>.tracks .tt{font-size:.93rem}
+h1{font:400 clamp(1.9rem,4.4vw,3.1rem)/1.08 var(--f-display);text-transform:none;letter-spacing:0;margin:.5rem 0 1.1rem;text-wrap:balance}
+article h3,.col h2{font:600 clamp(1.4rem,3vw,1.8rem)/1.2 var(--f-body);margin:2.4rem 0 .6rem;text-wrap:balance}
+article h3 .anchor,article h4 .anchor{margin-left:.35rem;color:var(--muted);text-decoration:none;opacity:0;font-size:.7em}
+article h3:hover .anchor{opacity:1}
+article h4{font:600 1.15rem/1.3 var(--f-body);margin:1.6rem 0 .3rem}
+.readmeta{font:400 .76rem/1.4 var(--f-mono);color:var(--muted);margin:0}.readmeta .tn{color:var(--beam);font-weight:600}
+p.short{background:var(--paper);border-left:2px solid var(--beam);padding:1rem 1.2rem;border-radius:0 6px 6px 0;font-size:1.12rem}
+.intoc{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:.9rem 1.1rem;margin:1rem 0}
+.intoc ol{margin:.2rem 0 0;padding-left:1.2rem;font-size:.98rem;columns:2;column-gap:2rem}.intoc li{break-inside:avoid}
+sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:none;color:var(--beam)}
+sup.fn .fc{margin-right:.1em}
+article table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}
+article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th{font:600 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:2px solid var(--blue);font-style:italic}
+.qa{margin:2.6rem 0;background:var(--paper);border-radius:6px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
+.fix{font:400 .8rem/1.4 var(--f-mono)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2.4rem 0}
+nav.pn a{display:block;padding:1rem;border:1px solid var(--line);border-radius:6px;text-decoration:none;color:var(--ink);font:600 1.05rem/1.25 var(--f-body);background:var(--paper)}
+nav.pn a span{display:block;font:600 .68rem/1.4 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}nav.pn .nx{text-align:right}
+.refs{font-size:.93rem;border-top:1px solid var(--line);margin-top:2rem}.refs li{margin:.25rem 0;overflow-wrap:anywhere}
+.allsec{border-top:1px solid var(--beam);margin-top:3rem;padding-top:1rem}
+
+/* modules: always dark, like the room */
+.mod{background:var(--case);color:#f0e9dc;border:1px solid rgba(230,235,238,.12);border-radius:8px;padding:1.2rem clamp(1rem,3vw,1.6rem);margin:2rem 0;min-width:0;max-width:100%;border-top:1px solid var(--beam);
+  --ink:#f0e9dc;--muted:#a39a8c;--line:rgba(240,233,220,.13);--link:#ff4b2b;--paper:#161412;--beam:#ff4b2b;--beam-ink:#ffffff}
+.mod .kick{font:600 .66rem/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--beam);margin:0}
+.mod h3{font:400 1.5rem/1.2 var(--f-display);text-transform:none;margin:.6rem 0 .5rem;color:#fff}
+.mod-head p{font-size:.98rem;color:#aab4be;margin:.2rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin:.4rem 0 .8rem}
+.tools input{font:400 1rem/1.2 var(--f-mono);padding:.6rem .7rem;border:1px solid var(--line);border-radius:4px;background:#020305;color:#f0e9dc;min-width:min(100%,20rem);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.3rem}
+.chips button{font:600 .66rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.5rem .65rem;border-radius:3px;border:1px solid var(--line);background:transparent;color:#f0e9dc;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--beam);border-color:var(--beam);color:var(--beam-ink)}
+.cnt{font:600 .66rem/1 var(--f-mono);color:var(--beam)}
+.tbl{overflow-x:auto;max-width:100%}
+.dc{width:100%;border-collapse:collapse;font-size:.96rem;min-width:38rem}
+.dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+.dc th{white-space:nowrap;font:600 .66rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#8d98a4}
+.dc th,.dc td{overflow-wrap:break-word}
+.dc td.nm{font:600 1.02rem/1.25 var(--f-body);color:#fff;min-width:11rem}
+.dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#8d98a4}
+.dc td.k{text-transform:none;letter-spacing:0;font:400 .78rem/1.45 var(--f-mono);color:#c6ced6;overflow-wrap:normal}
+.dc .st{display:inline-block;white-space:nowrap;overflow-wrap:normal;font:600 .6rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .4rem;border:1px solid currentColor;border-radius:2px;color:#8d98a4}
+.dc .st.law{color:#ff4257}.dc .st.condition{color:#ffb347}.dc .st.guidance{color:#6f97ff}.dc .st.standard{color:var(--beam)}
+.dc tr.hide,.gl li.hide,.tl li.hide{display:none}
+a.s{font:400 .7rem/1 var(--f-mono);margin-left:.25rem}
+.tl{list-style:none;margin:0;padding:0;border-left:1px solid var(--beam);max-height:34rem;overflow:auto}
+.tl li{padding:.4rem 0 .6rem 1rem;position:relative;font-size:.98rem}.tl li::before{content:"";position:absolute;left:-.3rem;top:.8rem;width:.55rem;height:.55rem;border-radius:50%;background:var(--beam);box-shadow:0 0 8px color-mix(in srgb,var(--beam) 70%,transparent)}
+.tl .d{display:block;font:600 .66rem/1.5 var(--f-mono);color:var(--beam)}
+.gl{list-style:none;margin:0;padding:0;columns:20rem;column-gap:2rem}.gl li{break-inside:avoid;margin:0 0 .7rem;font-size:.98rem}.gl dfn{font:600 1.05rem/1.2 var(--f-body);font-style:normal;color:#fff;display:block}
+.res li{margin:.4rem 0;font-size:.98rem}
+#quiz .q{margin:0 0 1.2rem}#quiz .q p{margin:.2rem 0 .5rem;font-size:1.06rem}
+#quiz button{display:block;width:100%;text-align:left;font:400 1rem/1.3 var(--f-body);background:#0c1118;color:#f0e9dc;border:1px solid var(--line);border-radius:4px;padding:.6rem .8rem;margin:.3rem 0;cursor:pointer}
+#quiz button.right{border-color:var(--beam);background:#0a2415}#quiz button.wrong{border-color:#ff4257;background:#2a0a10}
+#quiz .why{font-size:.96rem;color:#aab4be}
+
+/* footer */
+.foot{background:var(--case);color:var(--etch);margin-top:3rem;padding:2rem max(16px,env(safe-area-inset-right,0px)) 3rem max(16px,env(safe-area-inset-left,0px));font-size:.93rem;border-top:1px solid color-mix(in srgb,var(--beam) 50%,transparent)}
+.foot-in{max-width:78rem;margin:0 auto}.foot a{color:#f0e9dc}.foot .k{color:var(--beam)}
+.sis{list-style:none;padding:0;columns:18rem;column-gap:2rem;margin:0 0 1.4rem}.sis li{margin:.2rem 0}.sis span{color:var(--etch)}
+
+@media (max-width:980px){.layout{grid-template-columns:minmax(0,1fr)}.layout>.tracks{position:static;max-height:none;margin:0 max(16px,env(safe-area-inset-right,0px)) 1rem max(16px,env(safe-area-inset-left,0px));order:2}}
+@media (max-width:760px){.hero-in{grid-template-columns:minmax(0,1fr)}.intoc ol{columns:1}.pn{grid-template-columns:1fr}nav.pn .nx{text-align:left}}
+@media print{.mast,.tracks,.foot,.progress,.cta,.console{display:none}}
+
+article th,article td{overflow-wrap:normal}
+
+/* the booth: sea-green enamel, a pleated curtain, a lit PHOTOS sign and a strip in the slot */
+.mast{border-bottom:5px solid #e6402f}
+.hero{position:relative;background:#0f3b3a;color:#f4efe2;--ink:#f4efe2;--muted:#b9d3cd;--line:rgba(244,239,226,.22);--beam:#ffd23f;--beam-ink:#16211f;--link:#ffd23f;border-bottom:0;padding-top:clamp(1.6rem,3.6vw,3rem);padding-bottom:clamp(2rem,4vw,3.2rem)}
+.hero-in{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);align-items:center;gap:clamp(1.4rem,4vw,3.4rem)}
+.title{font:400 clamp(3.2rem,6.4vw,5.8rem)/.9 var(--f-display);letter-spacing:-.01em;color:#f4efe2;margin:.2rem 0 1.3rem}
+.title i{font-style:normal;display:inline-block;background:#e6402f;color:#fff8e8;padding:.02em .16em .06em;margin-top:.08em;box-shadow:0 0 0 4px #0f3b3a,0 0 0 7px #ffd23f}
+.dek{font-style:normal;font-weight:600}.hero .stats{color:#b9d3cd}.cta a{border-width:2px}
+.pb{min-width:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;background:#1f6f6b;border:6px solid #0a2625;border-radius:14px;box-shadow:inset 0 0 0 3px #3a9a94;overflow:hidden}
+.pb-l{position:relative;min-height:19rem;background:repeating-linear-gradient(90deg,#b3261c 0 14px,#8f1d15 14px 22px,#c8321f 22px 34px);border-right:6px solid #0a2625;display:flex;flex-direction:column;justify-content:flex-end;padding:1rem}
+.pb-l::before{content:"PHOTOS";position:absolute;top:.8rem;left:50%;transform:translateX(-50%);background:#fff8e8;color:#b3261c;font:400 1.5rem/1 var(--f-display);letter-spacing:.08em;padding:.35rem .8rem .3rem;border-radius:4px;box-shadow:0 0 22px rgba(255,220,120,.7)}
+#pb-f{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .25s}#pb-f.on{opacity:.95;transition:none}
+.pb-b{position:relative;display:grid;gap:.5rem}
+#pb-go{min-height:3.4rem;border:0;border-radius:8px;background:#ffd23f;color:#16211f;font:400 1.35rem/1 var(--f-display);box-shadow:0 5px 0 #a8840f;cursor:pointer}#pb-go:active{transform:translateY(4px);box-shadow:0 1px 0 #a8840f}
+#pb-cam{min-height:2.75rem;border:2px solid #fff8e8;border-radius:8px;background:rgba(10,38,37,.75);color:#fff8e8;font:600 .74rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+#pb-go:focus-visible,#pb-cam:focus-visible{outline:4px solid #fff8e8;outline-offset:2px}
+.pb-r{width:clamp(7.6rem,17vw,10.5rem);background:#17524f;padding:.8rem .7rem 0;display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.pb-r::before{content:"";display:block;width:100%;height:.7rem;border-radius:4px;background:#0a2625;box-shadow:inset 0 2px 0 #000}
+#pb-s{width:88%;transform:translateY(-92%);transition:transform 1.6s cubic-bezier(.3,.8,.3,1)}#pb-s.out{transform:translateY(-2%)}
+#pb-s canvas{display:block;width:100%;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+#pb-o{grid-column:1/-1;margin:0;padding:.7rem 1rem;background:#0a2625;color:#f4efe2;font:600 .9rem/1.3 var(--f-mono);min-height:2.6em}
+@media (prefers-reduced-motion:reduce){#pb-s{transition:none}}
+@media (max-width:860px){.hero-in{grid-template-columns:minmax(0,1fr)}.title{font-size:clamp(3rem,15.5vw,5rem)}}
+h1{font:400 clamp(2rem,4.8vw,3.4rem)/1.05 var(--f-display)}
+/* chapter numbers are frames on a strip; the short version is a print with a white border */
+.readmeta .tn{display:inline-grid;place-items:center;min-width:2.5rem;height:2.1rem;margin-right:.5rem;background:#1c1a17;color:#f4efe2;font:400 1rem/1 var(--f-display);box-shadow:0 0 0 4px #f4efe2,0 0 0 5px var(--line)}
+p.short{border:0;background:var(--paper);box-shadow:0 0 0 1px var(--line),8px 8px 0 var(--paper2);padding:1.1rem 1.3rem}
+.path{border:2px solid var(--line);border-top:7px solid var(--red);border-radius:6px}.path:nth-child(2){border-top-color:#1f6f6b}.path:nth-child(3){border-top-color:#e0a800}.path:nth-child(4){border-top-color:#1c1a17}.path b{font:400 1.4rem/1.1 var(--f-display)}
+.tracks,.mod{border:4px solid #ffd23f;border-radius:10px}.mod h3,.paths h2{font-family:var(--f-display);font-weight:400;font-size:1.6rem}
+.lede p:first-of-type::first-letter{font-size:3.2em;color:var(--red)}
+.mast,.tracks,.mod,.foot{--beam:#ffd23f;--beam-ink:#16211f;--link:#ffe07a;--red:#ff7a66}
+.mod{--paper:#17403e}.tools input{background:#0a2625}#quiz button{background:#17403e}#quiz button.right{border-color:#7fe0a4;background:#0d3f2a}#quiz button.wrong{background:#4a120f;border-color:#ff7a63}
+.foot{border-top:5px solid #e6402f}
+
+/* find: a box office window and a wall of stubs */
+.mast-r{display:flex;align-items:center;gap:1rem}.find-l{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.6rem 0}
+.find{max-width:78rem;margin:clamp(2rem,5vw,3.6rem) auto 0;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));scroll-margin-top:1rem}
+.find h2{font:400 clamp(1.9rem,4.4vw,3rem)/1.05 var(--f-display);margin:0 0 1rem}
+.fbox{display:flex;gap:.7rem;margin-bottom:1.3rem}
+#fq{flex:1;min-width:0;min-height:3.6rem;padding:.6rem 1.1rem;font:400 1.25rem/1.2 var(--f-body);color:var(--ink);background:var(--paper);border:4px solid #ffd23f;border-radius:12px}
+#fq::placeholder{color:var(--muted);opacity:1}#fq:focus-visible,#fr:focus-visible{outline:4px solid #1f6f6b;outline-offset:2px}
+#fr{min-height:3.6rem;padding:.6rem 1.2rem;border:0;border-radius:12px;background:#e6402f;color:#16211f;font:400 1.15rem/1 var(--f-display);cursor:pointer}
+#fn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:.8rem}
+#fn a{--c:#ffd23f;display:flex;align-items:center;height:100%;min-height:4.9rem;box-sizing:border-box;padding:.8rem 1.6rem;color:#16211f;background:radial-gradient(circle at 0 50%,transparent .62rem,var(--c) .66rem) 0 0/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent .62rem,var(--c) .66rem) 100% 0/51% 100% no-repeat;font:600 1.06rem/1.25 var(--f-body);text-decoration:none}
+#fn li:nth-child(4n+2) a{--c:#ff8fc2}#fn li:nth-child(4n+3) a{--c:#3fd0c2}#fn li:nth-child(4n) a{--c:#ff9a6b}
+#fn a:hover,#fn a:focus-visible{text-decoration:underline;text-underline-offset:.2em}#fn a:focus-visible{outline:4px solid var(--ink)}
+#fo{list-style:none;margin:0;padding:0}#fo li{border-top:1px solid var(--line)}#fo a{display:block;padding:.95rem .2rem;color:var(--ink);text-decoration:none}#fo b{display:block;font:400 1.3rem/1.2 var(--f-display)}#fo a:hover b,#fo a:focus-visible b{text-decoration:underline}
+#fo span{display:block;margin-top:.3rem;color:var(--muted);line-height:1.45}#fo mark{background:#ffd23f;color:#16211f;padding:0 .1em}
+h3[id]{scroll-margin-top:1.2rem}h3:target{background:linear-gradient(#ffd23f,#ffd23f) 0 100%/100% .28em no-repeat;padding-bottom:.3em}
+#fn[hidden],#fo[hidden]{display:none}
+@media (max-width:560px){#fn{grid-template-columns:1fr 1fr;gap:.6rem}#fn a{padding:.7rem 1.05rem;font-size:.95rem;min-height:5.6rem}.fbox{flex-wrap:wrap}#fq{flex:1 0 100%;box-sizing:border-box}#fr{flex:1}.mast-r{gap:.7rem}}
+
+/* the wall of doors is a contact sheet of small prints */
+#fn a{--c:#fffaf0;min-height:4.8rem;padding:.8rem 1rem;color:#1c1a17;background:#fffaf0;border:1px solid rgba(28,26,23,.25);box-shadow:5px 5px 0 #1c1a17;font:600 1.02rem/1.25 var(--f-body)}
+#fn li:nth-child(4n+2) a{background:#d9e6e1}#fn li:nth-child(4n+3) a{background:#ffe7a3}#fn li:nth-child(4n) a{background:#f6d0c8}
+#fn li:nth-child(odd) a{transform:rotate(-.6deg)}#fn li:nth-child(even) a{transform:rotate(.5deg)}
+</style>
+<!-- tpa-meta-pixel: Meta base code. Measurement only - see the footer note. -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2368576097306858');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2368576097306858&amp;ev=PageView&amp;noscript=1"/></noscript>
+<style>.px-note{display:block;margin-top:.6em;font-size:.82em;opacity:.72}.px-note a{color:inherit}</style>
+<style>.use-note{display:block;margin:.6em 0 0}.use-note a{color:inherit}</style></head><body><a class="skip" href="#main">Skip to the text</a><div class="progress" id="progress" aria-hidden="true"></div>
+<header class="mast"><span><a href="https://cold.fyi">cold.fyi</a><span class="sep">/</span><a href="/" class="nm">The Photo Booth</a></span><span class="mast-r"><a class="find-l" href="/#find">Search</a><button class="theme-btn" id="theme-btn" type="button">Curtain open</button></span></header>
+<div class="layout"><nav class="tracks" aria-label="Sections"><p class="sl">Contents</p><ol><li><a href="/before/"><span class="tn">01</span><span class="tt">Before the curtain</span><span class="td">2 min</span></a></li><li><a href="/photomaton/"><span class="tn">02</span><span class="tt">The Photomaton</span><span class="td">2 min</span></a></li><li><a href="/inside/"><span class="tn">03</span><span class="tt">Inside the box</span><span class="td">3 min</span></a></li><li><a href="/strip/"><span class="tn">04</span><span class="tt">Four poses</span><span class="td">2 min</span></a></li><li><a href="/passport/"><span class="tn">05</span><span class="tt">The ID photo</span><span class="td">2 min</span></a></li><li><a href="/art/"><span class="tn">06</span><span class="tt">The booth as a studio</span><span class="td">2 min</span></a></li><li><a href="/purikura/"><span class="tn">07</span><span class="tt">Purikura</span><span class="td">2 min</span></a></li><li><a href="/digital/"><span class="tn">08</span><span class="tt">Weddings, malls and four cuts</span><span class="td">2 min</span></a></li><li><a href="/saving/"><span class="tn">09</span><span class="tt">The people saving the old ones</span><span class="td">2 min</span></a></li><li><a href="/keeping/"><span class="tn">10</span><span class="tt">Keeping a strip</span><span class="td">2 min</span></a></li><li><a href="/odd/"><span class="tn">11</span><span class="tt">The odd stuff</span><span class="td">2 min</span></a></li><li><a href="/booths/"><span class="tn">DB</span><span class="tt">Booths through history</span><span class="td"></span></a></li><li><a href="/numbers/"><span class="tn">DB</span><span class="tt">The numbers</span><span class="td"></span></a></li><li><a href="/glossary/"><span class="tn">DB</span><span class="tt">Glossary</span><span class="td"></span></a></li><li><a href="/all/"><span class="tn">DB</span><span class="tt">Everything on one page</span><span class="td"></span></a></li></ol></nav><main class="col" id="main"><h1>Everything on one page</h1><div class="lede"><p>In September 1925 a shop opened on Broadway with nothing in it but three cabinets and a line down the block.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup> You paid a quarter, sat behind a curtain and got eight small pictures of yourself, eight minutes later, that no photographer had seen.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></p>
+<p>A hundred years on there are two kinds of photo booth. One is a camera and a printer, and it's at every wedding. The other is a darkroom the size of a wardrobe, with a mechanical arm that dips a strip of paper into 14 tanks.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup> A few hundred of those are left.<sup class="fn"><a href="#src-76" data-n="76">76</a></sup></p>
+<p>They run on paper that came from a single factory in Russia, and on a few dozen people who learned to fix them because nobody else would.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-29" data-n="29">29</a></sup></p>
+<p>The strip that drops out is wet, slightly brown and the only copy there will ever be.</p></div><section id="before" class="allsec"><p class="readmeta">Chapter 01</p><h1>Before the curtain</h1><p class="short"><strong>The short version:</strong> People were trying to build a machine that took your picture for a coin from the 1880s. The early ones made a small portrait on a piece of tin, slowly and not very reliably, and needed a man standing next to them. The photo booth is the first one that could be left alone.</p>
+<h3 id="when-was-the-first-photo-booth">When was the first photo booth?<a class="anchor" href="#when-was-the-first-photo-booth" aria-label="Link to this">#</a></h3>
+<p>It depends what you'll accept. A patent for an automatic photography machine was filed in Baltimore in 1888 by William Pope and Edward Poole. Nobody has found evidence it was built.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<p>The first one known to have worked was shown at the 1889 World's Fair in Paris, the one the Eiffel Tower was built for. Its inventor, Ernest Enjalbert, called it an apparatus for automatic photography. You put in a coin, held still for a few seconds, and five minutes later it handed you a framed portrait on a thin metal plate.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-2" data-n="2">2</a></sup></p>
+<p>The same year a Chicago photographer, Mathew Steffens, patented his own. His needed a whole room and a team to run it.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup></p>
+<h3 id="what-was-the-bosco">What was the Bosco?<a class="anchor" href="#what-was-the-bosco" aria-label="Link to this">#</a></h3>
+<p>The first one that made money. Conrad Bernitt of Hamburg patented it in July 1890 and showed it at a photography exhibition there. It developed a tintype in about three minutes, in a small tin dish, and was named after an Italian stage magician.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-4" data-n="4">4</a></sup></p>
+<p>A tintype, or ferrotype, is a photograph made directly on a sheet of lacquered iron. There's no negative and no paper, which is why the early machines all used it: one object in, one object out.</p>
+<h3 id="why-didn-t-the-early-machines-last">Why didn't the early machines last?<a class="anchor" href="#why-didn-t-the-early-machines-last" aria-label="Link to this">#</a></h3>
+<p>They weren't really automatic. The chemicals needed changing constantly, the mechanisms jammed, and most of them worked only with an attendant on hand.<sup class="fn"><a href="#src-1" data-n="1">1</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-5" data-n="5">5</a></sup></p>
+<p>Two changes were still needed. A German inventor, Carl Sasse, built a machine in 1896 that used a negative and a positive, as ordinary photography did.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup> And around 1910 the machines began printing on strips of paper instead of metal.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<h3 id="did-britain-have-photo-strips-before-the-photo-booth">Did Britain have photo strips before the photo booth?<a class="anchor" href="#did-britain-have-photo-strips-before-the-photo-booth" aria-label="Link to this">#</a></h3>
+<p>In a way. Before the First World War, seaside studios in Brighton and elsewhere sold "sticky backs": small cheap portraits with gummed backs, shot and printed in strips. In 1916 a Brighton photographer patented a strip-printing apparatus that did part of the job by machine and the rest by hand.<sup class="fn"><a href="#src-7" data-n="7">7</a></sup></p>
+<p>It was the same product. It just had a person in it.</p></section><section id="photomaton" class="allsec"><p class="readmeta">Chapter 02</p><h1>The Photomaton</h1><p class="short"><strong>The short version:</strong> In September 1925 a Siberian immigrant opened a shop on Broadway with a machine that took eight pictures of you and gave them back in eight minutes for a quarter. A quarter of a million people came in the first six months. Eighteen months later he sold it for a million dollars.</p>
+<h3 id="who-invented-the-photo-booth">Who invented the photo booth?<a class="anchor" href="#who-invented-the-photo-booth" aria-label="Link to this">#</a></h3>
+<p>Anatol Josepho, born Josephewitz in Tomsk, Siberia, in 1894. He arrived in the United States in 1923 and raised $11,000 to build his machine.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-9" data-n="9">9</a></sup></p>
+<p>He called it the Photomaton. The studio opened in September 1925 at 1659 Broadway, between 51st and 52nd Streets, a few blocks from Times Square.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-11" data-n="11">11</a></sup></p>
+<p>Some accounts say 1926. The patent was filed in March 1925, and most histories, and the centenary exhibitions held in 2025, go with 1925.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-12" data-n="12">12</a></sup></p>
+<h3 id="what-did-the-first-photo-booth-cost">What did the first photo booth cost?<a class="anchor" href="#what-did-the-first-photo-booth-cost" aria-label="Link to this">#</a></h3>
+<p>Twenty-five cents for a strip of eight pictures, delivered in about eight minutes.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>The studio had three booths, with attendants, and it stayed open until 4 in the morning.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-14" data-n="14">14</a></sup> <em>Time</em> reported in April 1927 that 280,000 people had been through in the first six months.<sup class="fn"><a href="#src-8" data-n="8">8</a></sup></p>
+<p>Nothing about it was new except the price and the speed. A portrait at a studio meant an appointment, a sitting and a return visit. This was a quarter and a short wait, with nobody watching.</p>
+<h3 id="how-much-did-josepho-sell-the-photo-booth-for">How much did Josepho sell the photo booth for?<a class="anchor" href="#how-much-did-josepho-sell-the-photo-booth-for" aria-label="Link to this">#</a></h3>
+<p>One million dollars, plus royalties, in March 1927.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup> The buyers were a group led by Henry Morgenthau Sr., who had been the American ambassador to Turkey.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup> The <em>New York Times</em> headline called him the young Photomaton inventor celebrating his first million.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>The new owners took the design to a factory and started building booths for the whole country.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup> Josepho sold the European rights the following year.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup></p>
+<h3 id="when-did-photo-booths-reach-europe">When did photo booths reach Europe?<a class="anchor" href="#when-did-photo-booths-reach-europe" aria-label="Link to this">#</a></h3>
+<p>In 1928. A British financier, Clarence Hatry, set up the Photomaton Parent Corporation in London that year, and the first booths were installed in Paris.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-16" data-n="16">16</a></sup></p>
+<p>Within a few years, by one historian's account, they were everywhere from Paris to Shanghai.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<h3 id="why-did-the-photo-booth-take-off-when-earlier-machines-hadn-t">Why did the photo booth take off when earlier machines hadn't?<a class="anchor" href="#why-did-the-photo-booth-take-off-when-earlier-machines-hadn-t" aria-label="Link to this">#</a></h3>
+<p>It worked without help, and it was private. You sat alone behind a curtain, and the portrait was taken with nobody looking at you.<sup class="fn"><a href="#src-18" data-n="18">18</a></sup></p>
+<p>A photographer who wrote a history of the booth put it this way: for a quarter, people could get some memory of who they were, on a first date, an anniversary, a graduation.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<h3 id="what-happened-to-the-photomaton-company-in-britain">What happened to the Photomaton company in Britain?<a class="anchor" href="#what-happened-to-the-photomaton-company-in-britain" aria-label="Link to this">#</a></h3>
+<p>It became part of one of the biggest financial collapses of the century. Clarence Hatry had seen the machine on a trip to New York, bought the rights, and got his money back by floating Photomaton Parent Corporation on the London market. The issue sold so well that he floated more companies, one for each region of the world.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup></p>
+<p>The booths themselves struggled.<sup class="fn"><a href="#src-19" data-n="19">19</a></sup> In September 1929 the whole Hatry group failed, and he was later sentenced to 14 years for fraud. Economists have counted the crash of his companies among the things that set off the Wall Street crash a month later.<sup class="fn"><a href="#src-20" data-n="20">20</a></sup></p>
+<p>The machine outlived the paper built on top of it.</p></section><section id="inside" class="allsec"><p class="readmeta">Chapter 03</p><h1>Inside the box</h1><p class="short"><strong>The short version:</strong> A chemical photo booth has no film and makes no negative. The lens puts your face straight onto a strip of photographic paper, and a mechanical arm carries that strip through a row of small tanks that develop it, dissolve the negative image and bring up a positive. Then it drops out of a slot, wet.</p>
+<h3 id="how-does-an-old-photo-booth-work">How does an old photo booth work?<a class="anchor" href="#how-does-an-old-photo-booth-work" aria-label="Link to this">#</a></h3>
+<ol>
+<li><strong>You sit down and feed it.</strong> The stool spins to set your height. There's a line or a mirror to show where your eyes should be.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-10" data-n="10">10</a></sup></li>
+<li><strong>Four flashes.</strong> Each one exposes a separate frame on a roll of light-sensitive paper inside the camera. A mirror sends your image straight onto the paper.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup></li>
+<li><strong>The strip is cut</strong> from the roll and handed to a mechanical arm, which technicians call the spider.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-23" data-n="23">23</a></sup></li>
+<li><strong>The arm dips it</strong> into one tank after another, in the dark.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup></li>
+<li><strong>It slides down a chute</strong> to the outside, still damp.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup></li>
+</ol>
+<p>A typical American booth weighs about 850 pounds.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup></p>
+<h3 id="is-there-film-in-a-photo-booth">Is there film in a photo booth?<a class="anchor" href="#is-there-film-in-a-photo-booth" aria-label="Link to this">#</a></h3>
+<p>No. People call them film booths, but there's only paper: a direct positive paper that is the photograph. Nothing is printed from anything.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup></p>
+<p>That's why every strip is unique. There's no negative to print a second copy from, and no file.<sup class="fn"><a href="#src-25" data-n="25">25</a></sup></p>
+<h3 id="what-chemicals-are-in-a-photo-booth">What chemicals are in a photo booth?<a class="anchor" href="#what-chemicals-are-in-a-photo-booth" aria-label="Link to this">#</a></h3>
+<p>It's a reversal process, the same idea as slide film. One technician's count is 14 tanks, and the strip goes into each one several times.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup> A published setup for one modern paper runs like this:<sup class="fn"><a href="#src-26" data-n="26">26</a></sup></p>
+<table>
+<thead>
+<tr>
+<th>Tanks</th>
+<th>What's in them</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 to 4</td>
+<td>Developer, the first two warmed</td>
+<td>Brings up a negative image in silver</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Water</td>
+<td>Rinse</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Bleach</td>
+<td>Dissolves that negative away</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Water</td>
+<td>Rinse</td>
+</tr>
+<tr>
+<td>8 and 9</td>
+<td>Clearing bath</td>
+<td>Removes the bleach stain</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Water</td>
+<td>Rinse</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Toner</td>
+<td>Turns the silver salts that are left into the positive picture</td>
+</tr>
+<tr>
+<td>12 to 14</td>
+<td>Water</td>
+<td>Final rinses</td>
+</tr>
+</tbody>
+</table>
+<p>The trick is step six. The first developer makes an ordinary negative. The bleach removes it and leaves behind the unexposed parts, which are the opposite of the negative. The toner then darkens those, and you have a positive.<sup class="fn"><a href="#src-27" data-n="27">27</a></sup></p>
+<h3 id="why-do-photo-booth-pictures-look-brownish">Why do photo booth pictures look brownish?<a class="anchor" href="#why-do-photo-booth-pictures-look-brownish" aria-label="Link to this">#</a></h3>
+<p>The toner. It's often a sulfide type, which produces a warm, slightly sepia image and not a neutral black.<sup class="fn"><a href="#src-27" data-n="27">27</a></sup></p>
+<h3 id="how-long-does-a-photo-booth-take">How long does a photo booth take?<a class="anchor" href="#how-long-does-a-photo-booth-take" aria-label="Link to this">#</a></h3>
+<p>About three to four minutes for the old chemical ones.<sup class="fn"><a href="#src-28" data-n="28">28</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-21" data-n="21">21</a></sup> One operator at the Minnesota State Fair says his take about three minutes, and has changed his signs to say six and a half, to lower expectations.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup></p>
+<p>When these machines were built, in the 1960s and 1970s, three minutes counted as instant.<sup class="fn"><a href="#src-29" data-n="29">29</a></sup></p>
+<h3 id="why-does-the-strip-come-out-wet">Why does the strip come out wet?<a class="anchor" href="#why-does-the-strip-come-out-wet" aria-label="Link to this">#</a></h3>
+<p>Its last stop was a tank of water. A warm-air blower helps, but the strip that lands in the slot is usually damp and smells of chemistry.<sup class="fn"><a href="#src-30" data-n="30">30</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-31" data-n="31">31</a></sup> One museum's leaflet for children covers it in four words: if it's wet, don't worry.<sup class="fn"><a href="#src-32" data-n="32">32</a></sup></p>
+<h3 id="why-do-they-break-down-so-much">Why do they break down so much?<a class="anchor" href="#why-do-they-break-down-so-much" aria-label="Link to this">#</a></h3>
+<p>They are a darkroom, a camera and a vending machine in one cabinet, and the newest of them is decades old. The chemistry has to be refreshed, the flash, the aperture and the developer have to be kept in balance with each other, and the transmission that moves the arm wears.<sup class="fn"><a href="#src-24" data-n="24">24</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-28" data-n="28">28</a></sup></p>
+<p>One Melbourne operator reckons about 60 people in the world know how to keep one running.<sup class="fn"><a href="#src-29" data-n="29">29</a></sup></p></section><section id="strip" class="allsec"><p class="readmeta">Chapter 04</p><h1>Four poses</h1><p class="short"><strong>The short version:</strong> The first booths gave you eight pictures. The strip of four came in the 1930s and never left. For most of the 20th century nearly every chemical booth in the world came from one of two factories, one in Los Angeles and one in England.</p>
+<h3 id="why-does-a-photo-booth-take-four-pictures">Why does a photo booth take four pictures?<a class="anchor" href="#why-does-a-photo-booth-take-four-pictures" aria-label="Link to this">#</a></h3>
+<p>Because a rival of the original cut it from eight. In 1934 the International Mutoscope Reel Company of New York, run by William Rabkin, bought into the business, restyled the booth in Art Deco and called it the Photomatic.<sup class="fn"><a href="#src-4" data-n="4">4</a></sup> Its later Deluxe Photomat gave four images on a strip, and that became the standard.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup></p>
+<p>The earliest Photomatics didn't make strips at all. They made one picture in a small metal frame.<sup class="fn"><a href="#src-33" data-n="33">33</a></sup></p>
+<p>A booth in the Swiss Camera Museum, from the same family of machines, advertises four different poses in three minutes for two francs. The sign shows that it used to be one franc.<sup class="fn"><a href="#src-6" data-n="6">6</a></sup></p>
+<h3 id="why-do-people-in-old-strips-look-left-right-and-up">Why do people in old strips look left, right and up?<a class="anchor" href="#why-do-people-in-old-strips-look-left-right-and-up" aria-label="Link to this">#</a></h3>
+<p>The first flash tends to catch people by surprise.<sup class="fn"><a href="#src-21" data-n="21">21</a></sup> Some booths tried to help. Instructions inside mid-century machines told you to look ahead, then right, then left, then up, which is why so many old strips show somebody dutifully turning their head.<sup class="fn"><a href="#src-34" data-n="34">34</a></sup></p>
+<h3 id="who-made-photo-booths">Who made photo booths?<a class="anchor" href="#who-made-photo-booths" aria-label="Link to this">#</a></h3>
+<p>In the United States, mostly Auto-Photo of Los Angeles.</p>
+<ul>
+<li><strong>Model 9</strong>, 1940s. A curved Art Deco cabinet with a floodlight flash. The standard American booth until the mid-1950s.<sup class="fn"><a href="#src-35" data-n="35">35</a></sup></li>
+<li><strong>Model 11</strong>, mid-1950s. The one most people picture. A version without a curtain, which printed a number beside each frame, was sold for police and prison mug shots.<sup class="fn"><a href="#src-35" data-n="35">35</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-15" data-n="15">15</a></sup></li>
+<li><strong>Model 14</strong>, 1960s. Later booths with patterned backdrops.<sup class="fn"><a href="#src-36" data-n="36">36</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-37" data-n="37">37</a></sup></li>
+</ul>
+<p>In Britain it was Photo-Me. By one booth owner's account those were the only two factories that built them in quantity, and the youngest chemical booth in the world is now more than 30 years old.<sup class="fn"><a href="#src-38" data-n="38">38</a></sup></p>
+<h3 id="who-owned-the-booths-in-bus-stations-and-shops">Who owned the booths in bus stations and shops?<a class="anchor" href="#who-owned-the-booths-in-bus-stations-and-shops" aria-label="Link to this">#</a></h3>
+<p>Vending companies, the same kind that ran <a href="https://jukebox.cold.fyi/route/#who-owns-the-jukebox-in-a-bar">jukeboxes</a> and cigarette machines. One of the people behind the directory Photobooth.net describes the old trade as "a bunch of old-time vending guys".<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<h3 id="what-size-is-a-photo-booth-strip">What size is a photo booth strip?<a class="anchor" href="#what-size-is-a-photo-booth-strip" aria-label="Link to this">#</a></h3>
+<p>Modern digital booths print a strip two inches by six.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup> Chemical strips are narrower. The Warhol strips in the Metropolitan Museum are about one and a half inches by seven and three-quarters.<sup class="fn"><a href="#src-39" data-n="39">39</a></sup></p></section><section id="passport" class="allsec"><p class="readmeta">Chapter 05</p><h1>The ID photo</h1><p class="short"><strong>The short version:</strong> The booth people remember is the one they went into for fun. The booth that paid the bills made passport pictures. It still does, and the rules it has to meet are now written for face-recognition software.</p>
+<h3 id="were-photo-booths-made-for-passport-photos">Were photo booths made for passport photos?<a class="anchor" href="#were-photo-booths-made-for-passport-photos" aria-label="Link to this">#</a></h3>
+<p>That was the serious business from early on. French ads for the Photomaton in 1927 offered six photos in eight minutes and used one word to say what for: identity.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup></p>
+<p>Passports had begun to carry photographs around 1914, at first with no rules about them at all.<sup class="fn"><a href="#src-40" data-n="40">40</a></sup> A machine that made small, cheap, identical portraits in a few minutes suited that job exactly.</p>
+<h3 id="who-runs-the-passport-photo-booths">Who runs the passport photo booths?<a class="anchor" href="#who-runs-the-passport-photo-booths" aria-label="Link to this">#</a></h3>
+<p>In much of Europe and Asia, one company. Photo-Me International, based in Epsom, Surrey, was incorporated in 1962.<sup class="fn"><a href="#src-41" data-n="41">41</a></sup> It renamed itself ME Group in 2022, because photo booths had become a smaller share of what it does. It also runs laundry machines.<sup class="fn"><a href="#src-42" data-n="42">42</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-43" data-n="43">43</a></sup></p>
+<p>It operates in 19 countries and has more than 3,500 photo booths in Britain alone.<sup class="fn"><a href="#src-43" data-n="43">43</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-41" data-n="41">41</a></sup></p>
+<h3 id="why-can-t-you-smile-in-a-passport-photo">Why can't you smile in a passport photo?<a class="anchor" href="#why-can-t-you-smile-in-a-passport-photo" aria-label="Link to this">#</a></h3>
+<p>Because a machine has to match the picture to your face. Britain has required a neutral expression with the mouth closed since 2004, when it moved to biometric passports under international standards.<sup class="fn"><a href="#src-40" data-n="40">40</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-44" data-n="44">44</a></sup></p>
+<p>The standards come from the International Civil Aviation Organization, a United Nations body, and every booth sold for official photos is built to meet them.<sup class="fn"><a href="#src-45" data-n="45">45</a></sup></p>
+<p>One writer who looked at the research found that neutral became the default because it's repeatable and easy for a human inspector to judge, not because tests showed software preferred it.<sup class="fn"><a href="#src-46" data-n="46">46</a></sup></p>
+<h3 id="what-is-a-photo-code">What is a photo code?<a class="anchor" href="#what-is-a-photo-code" aria-label="Link to this">#</a></h3>
+<p>A way to skip the paper. In Britain a booth can give you a code along with your prints. You type the code into the online passport application and the booth's digital file is attached.<sup class="fn"><a href="#src-47" data-n="47">47</a></sup></p>
+<p>The government's own guidance says photos from a booth or a shop are more likely to be accepted than ones taken on your own phone.<sup class="fn"><a href="#src-47" data-n="47">47</a></sup></p>
+<h3 id="did-color-replace-black-and-white">Did color replace black and white?<a class="anchor" href="#did-color-replace-black-and-white" aria-label="Link to this">#</a></h3>
+<p>In Europe, almost completely. In the United States both kinds of booth stayed common.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup> Then digital cameras and printers replaced the tanks in nearly all of them. For a company running thousands of machines, a booth with no chemistry to refresh was an easy decision.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup></p>
+<p>This is general information. Photo rules differ by country and change, so check the issuing office's own page.</p></section><section id="art" class="allsec"><p class="readmeta">Chapter 06</p><h1>The booth as a studio</h1><p class="short"><strong>The short version:</strong> Artists got into the photo booth almost as soon as it reached Paris. The Surrealists liked that nobody was behind the camera. Andy Warhol liked that it made the same picture again and again. Since then it has had museum shows of its own.</p>
+<h3 id="why-did-the-surrealists-love-the-photo-booth">Why did the Surrealists love the photo booth?<a class="anchor" href="#why-did-the-surrealists-love-the-photo-booth" aria-label="Link to this">#</a></h3>
+<p>Because it was automatic. When booths arrived in Paris in 1928, Andre Breton turned up with a crowd of his fellow Surrealists.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> Their whole program was art made without conscious control, and here was a camera with no operator that didn't give you time to compose yourself.</p>
+<p>The pictures themselves are fairly plain.<sup class="fn"><a href="#src-13" data-n="13">13</a></sup> The idea mattered more. A Brussels critic called it automatic writing, done with portraits.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup></p>
+<h3 id="what-did-andy-warhol-do-with-photo-booths">What did Andy Warhol do with photo booths?<a class="anchor" href="#what-did-andy-warhol-do-with-photo-booths" aria-label="Link to this">#</a></h3>
+<p>He used them as a camera he didn't have to operate. In 1963 he took the collector Ethel Scull to a booth in Times Square and spent an hour feeding it coins while she posed. He left with hundreds of frames and made a painting from 36 of them.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup></p>
+<p>His own booth self-portraits from about 1963 are in the Metropolitan Museum of Art, catalogued as gelatin silver prints, each strip a little under eight inches tall.<sup class="fn"><a href="#src-39" data-n="39">39</a></sup></p>
+<h3 id="who-else-has-made-art-in-a-photo-booth">Who else has made art in a photo booth?<a class="anchor" href="#who-else-has-made-art-in-a-photo-booth" aria-label="Link to this">#</a></h3>
+<p>A long list. Exhibitions on the subject have included Cindy Sherman, Arnulf Rainer, Thomas Ruff, Richard Avedon and Gillian Wearing.<sup class="fn"><a href="#src-50" data-n="50">50</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-51" data-n="51">51</a></sup></p>
+<p>The piece most often singled out is Franco Vaccari's, from 1972. He put a booth in a gallery with an instruction on the wall asking visitors to leave a photographic trace of their passing, and the strips they stuck up became the work.<sup class="fn"><a href="#src-51" data-n="51">51</a></sup></p>
+<h3 id="has-there-been-a-museum-show-about-photo-booths">Has there been a museum show about photo booths?<a class="anchor" href="#has-there-been-a-museum-show-about-photo-booths" aria-label="Link to this">#</a></h3>
+<p>Several.</p>
+<ul>
+<li><em>Behind the Curtain</em>, at the Musee de l'Elysee in Lausanne in 2012, gathered more than 600 works by about 60 artists, and traveled to Brussels and Vienna.<sup class="fn"><a href="#src-16" data-n="16">16</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-50" data-n="50">50</a></sup></li>
+<li><em>Strike a Pose! 100 Years of the Photobooth</em> ran at the Photographers' Gallery in London for the centenary in 2025.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup></li>
+<li>In the United States, a rental company called Photomatica runs small photo booth museums in Los Angeles, San Francisco and Houston.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></li>
+</ul>
+<h3 id="why-do-booth-pictures-look-the-way-they-do">Why do booth pictures look the way they do?<a class="anchor" href="#why-do-booth-pictures-look-the-way-they-do" aria-label="Link to this">#</a></h3>
+<p>The camera doesn't move, the lens doesn't change and the light comes from the same place every time. Everybody gets the same frame. What's left to vary is the face, and what people do in the moment before each flash.</p>
+<p>That sameness is the reason the pictures work as a set. A hundred strips from the same booth look like one long piece of film.</p></section><section id="purikura" class="allsec"><p class="readmeta">Chapter 07</p><h1>Purikura</h1><p class="short"><strong>The short version:</strong> In 1995 a Japanese game company put a photo booth in arcades that printed your picture as a sheet of stickers. Within two years there were about 45,000 of them. It's the one branch of the photo booth that never went away, and most of what a phone camera does to a face was tried there first.</p>
+<h3 id="what-is-purikura">What is purikura?<a class="anchor" href="#what-is-purikura" aria-label="Link to this">#</a></h3>
+<p>A photo sticker booth, and the stickers that come out of it. The word is a clipped Japanese pronunciation of Print Club, the name of the first machine.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<p>It isn't a passport booth with decorations. Two or three friends go in together, the machine takes a series of pictures, and then they stand at a touchscreen outside and draw on them before printing.<sup class="fn"><a href="#src-52" data-n="52">52</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-3" data-n="3">3</a></sup></p>
+<h3 id="who-invented-purikura">Who invented purikura?<a class="anchor" href="#who-invented-purikura" aria-label="Link to this">#</a></h3>
+<p>Sasaki Miho, who was 30 and working at the game company Atlus. In 1994 she noticed that high school girls were decorating their notebooks with stickers, and proposed a machine that made stickers of their own faces.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-53" data-n="53">53</a></sup></p>
+<p>Her bosses turned it down at first.<sup class="fn"><a href="#src-53" data-n="53">53</a></sup> Atlus then built it with Sega, and Print Club went into arcades in July 1995.<sup class="fn"><a href="#src-54" data-n="54">54</a></sup></p>
+<h3 id="how-big-did-purikura-get">How big did purikura get?<a class="anchor" href="#how-big-did-purikura-get" aria-label="Link to this">#</a></h3>
+<p>Very. Sales were slow until the boy band SMAP featured the machine on television.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup> By October 1997 there were 45,000 units in Japan.<sup class="fn"><a href="#src-55" data-n="55">55</a></sup> A machine sold for 1.225 million yen.<sup class="fn"><a href="#src-56" data-n="56">56</a></sup> Rival makers piled in, and by 1997 the business was worth more than $950 million a year.<sup class="fn"><a href="#src-57" data-n="57">57</a></sup></p>
+<p>The count peaked at around 50,000. In recent years it has settled at about 10,000.<sup class="fn"><a href="#src-54" data-n="54">54</a></sup></p>
+<h3 id="what-did-purikura-add-to-photography">What did purikura add to photography?<a class="anchor" href="#what-did-purikura-add-to-photography" aria-label="Link to this">#</a></h3>
+<p>Nearly everything a selfie app does. Borders and stamps came first, then handwriting, then skin smoothing and enlarged eyes.<sup class="fn"><a href="#src-58" data-n="58">58</a></sup> The Getty's account of the photo booth says simply that purikura led to the modern selfie.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<p>It also kept one thing the phone can't match: a small room with studio lighting.<sup class="fn"><a href="#src-59" data-n="59">59</a></sup></p>
+<h3 id="did-purikura-work-outside-japan">Did purikura work outside Japan?<a class="anchor" href="#did-purikura-work-outside-japan" aria-label="Link to this">#</a></h3>
+<p>Not for its inventors. Atlus tried the United States and China and the fad didn't take.<sup class="fn"><a href="#src-60" data-n="60">60</a></sup> The format did spread on its own through East Asia, and sticker-photo shops are a fixture in Seoul.<sup class="fn"><a href="#src-3" data-n="3">3</a></sup></p>
+<h3 id="why-are-some-purikura-arcades-women-only">Why are some purikura arcades women-only?<a class="anchor" href="#why-are-some-purikura-arcades-women-only" aria-label="Link to this">#</a></h3>
+<p>Many Japanese arcades don't let men into the sticker-booth section on their own. Peeping is the reason usually given.<sup class="fn"><a href="#src-61" data-n="61">61</a></sup></p></section><section id="digital" class="allsec"><p class="readmeta">Chapter 08</p><h1>Weddings, malls and four cuts</h1><p class="short"><strong>The short version:</strong> The chemical booth nearly vanished around 2000. The photo booth didn't. It turned into a camera and a printer on a stand at weddings, then into whole shops in Seoul where the booth is the entire business.</p>
+<h3 id="when-did-photo-booths-go-digital">When did photo booths go digital?<a class="anchor" href="#when-did-photo-booths-go-digital" aria-label="Link to this">#</a></h3>
+<p>Through the 1990s and 2000s. A digital camera and a dye printer replaced the paper roll and the tanks. The strip comes out dry, in seconds.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-62" data-n="62">62</a></sup></p>
+<p>Prints from these machines are made by a process called dye sublimation: heat drives dye out of a ribbon and into the surface of the paper.<sup class="fn"><a href="#src-63" data-n="63">63</a></sup></p>
+<h3 id="why-is-there-a-photo-booth-at-every-wedding">Why is there a photo booth at every wedding?<a class="anchor" href="#why-is-there-a-photo-booth-at-every-wedding" aria-label="Link to this">#</a></h3>
+<p>Because once the booth was a camera and a printer, it could travel. Between 2005 and 2012, by the Getty's account, more people searched online for a photo booth to rent than for a DJ. Los Angeles alone has more than 600 rental companies.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></p>
+<p>In the United States it's a business of about 3,300 companies and roughly $100 million a year.<sup class="fn"><a href="#src-64" data-n="64">64</a></sup> In Britain a booth for a three- or four-hour wedding reception costs about 350 to 650 pounds.<sup class="fn"><a href="#src-65" data-n="65">65</a></sup></p>
+<h3 id="what-kinds-of-photo-booth-are-there-now">What kinds of photo booth are there now?<a class="anchor" href="#what-kinds-of-photo-booth-are-there-now" aria-label="Link to this">#</a></h3>
+<ul>
+<li><strong>Enclosed.</strong> The classic box with a curtain.</li>
+<li><strong>Open-air.</strong> A camera, a light and a backdrop, with no walls, so more people fit in the picture. The largest part of the rental trade.<sup class="fn"><a href="#src-64" data-n="64">64</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-66" data-n="66">66</a></sup></li>
+<li><strong>Mirror.</strong> A full-length mirror with a camera and a touchscreen behind the glass.<sup class="fn"><a href="#src-64" data-n="64">64</a></sup></li>
+<li><strong>360.</strong> You stand on a platform while a camera on an arm circles you and makes a slow-motion video.<sup class="fn"><a href="#src-67" data-n="67">67</a></sup></li>
+</ul>
+<h3 id="what-is-a-four-cut-photo">What is a four-cut photo?<a class="anchor" href="#what-is-a-four-cut-photo" aria-label="Link to this">#</a></h3>
+<p>A Korean photo strip, and at this point a Korean habit. The brand that started it, Life Four Cuts, began as a single unstaffed booth on a street in Daegu in 2017.<sup class="fn"><a href="#src-68" data-n="68">68</a></sup> By late 2022 it had almost 400 shops.<sup class="fn"><a href="#src-68" data-n="68">68</a></sup></p>
+<p>The format is deliberately old: four frames in a vertical strip. What's new is the room around it. A four-cut shop has several booths with different lighting and backdrops, shelves of hats, headbands and props, and no staff. Two prints cost about 4,000 won.<sup class="fn"><a href="#src-69" data-n="69">69</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-70" data-n="70">70</a></sup></p>
+<p>The company says 2.3 million people a month visit its Korean shops.<sup class="fn"><a href="#src-71" data-n="71">71</a></sup></p>
+<h3 id="how-big-did-the-korean-photo-booth-boom-get">How big did the Korean photo booth boom get?<a class="anchor" href="#how-big-did-the-korean-photo-booth-boom-get" aria-label="Link to this">#</a></h3>
+<p>Big enough to overshoot. Card-spending data showed sales at photo booth chains up 271 percent in 2022 over the year before.<sup class="fn"><a href="#src-72" data-n="72">72</a></sup> More than 50 brands piled in.<sup class="fn"><a href="#src-73" data-n="73">73</a></sup> Around one Seoul subway station a reporter counted five shops within 130 meters.<sup class="fn"><a href="#src-73" data-n="73">73</a></sup></p>
+<p>By 2026 Korean business papers were running the other story: used kiosks for urgent sale, and more shops than customers.<sup class="fn"><a href="#src-73" data-n="73">73</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-74" data-n="74">74</a></sup></p>
+<p>The idea has traveled anyway. Life Four Cuts has about 160 shops in 16 other countries.<sup class="fn"><a href="#src-75" data-n="75">75</a></sup></p>
+<h3 id="is-a-phone-not-good-enough">Is a phone not good enough?<a class="anchor" href="#is-a-phone-not-good-enough" aria-label="Link to this">#</a></h3>
+<p>For a picture, yes. People aren't paying for a picture. They're paying for a small room, flattering light, a countdown and something to hold afterwards. A Korean professor quoted on the boom pointed at the same things the Photomaton had in 1925: it's cheap, and nobody is watching.<sup class="fn"><a href="#src-68" data-n="68">68</a></sup></p></section><section id="saving" class="allsec"><p class="readmeta">Chapter 09</p><h1>The people saving the old ones</h1><p class="short"><strong>The short version:</strong> There are a few hundred working chemical photo booths left on earth. The paper they need was made in one factory in Russia. A small, stubborn group of technicians, most of whom taught themselves, are the only reason any still run.</p>
+<h3 id="how-many-analog-photo-booths-are-left">How many analog photo booths are left?<a class="anchor" href="#how-many-analog-photo-booths-are-left" aria-label="Link to this">#</a></h3>
+<p>Nobody has an exact count. The people who run them say fewer than 200.<sup class="fn"><a href="#src-76" data-n="76">76</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-77" data-n="77">77</a></sup> Other recent estimates are about 270, with 100 of those in the United States, or about 300.<sup class="fn"><a href="#src-38" data-n="38">38</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-78" data-n="78">78</a></sup></p>
+<p>Whichever number is right, it's a sliver of what there used to be.</p>
+<h3 id="why-did-the-chemical-booths-disappear">Why did the chemical booths disappear?<a class="anchor" href="#why-did-the-chemical-booths-disappear" aria-label="Link to this">#</a></h3>
+<p>Their owners converted them. A digital booth needs no chemistry, breaks down less and prints in seconds. The companies that ran the machines saw no reason to keep the tanks.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup></p>
+<p>The people who could fix them retired, often without passing on what they knew.<sup class="fn"><a href="#src-79" data-n="79">79</a></sup> No factory has built a chemical booth in more than 30 years.<sup class="fn"><a href="#src-38" data-n="38">38</a></sup></p>
+<h3 id="why-does-photo-booth-paper-come-from-russia">Why does photo booth paper come from Russia?<a class="anchor" href="#why-does-photo-booth-paper-come-from-russia" aria-label="Link to this">#</a></h3>
+<p>Because one company kept making it. The direct positive paper these booths use was for years produced only by Slavich, a Russian firm, as a sideline to its other products.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup></p>
+<p>When Russia invaded Ukraine in 2022, shipments stopped. An American owner told NBC that a lot of photo booth technicians went under.<sup class="fn"><a href="#src-48" data-n="48">48</a></sup></p>
+<p>The ones who survived did it by pooling paper and working out how to run the machines on other stock. A recipe for one Czech-made paper, with tank-by-tank settings, now circulates as a PDF.<sup class="fn"><a href="#src-26" data-n="26">26</a></sup> An Australian operator describes the owners as one community working on the paper problem together.<sup class="fn"><a href="#src-29" data-n="29">29</a></sup></p>
+<h3 id="who-is-keeping-analog-photo-booths-alive">Who is keeping analog photo booths alive?<a class="anchor" href="#who-is-keeping-analog-photo-booths-alive" aria-label="Link to this">#</a></h3>
+<p>A partial list.</p>
+<ul>
+<li><strong>Photoautomat</strong>, Berlin. Started in 2004 by people who put restored black-and-white booths on street corners. They've flourished there since.<sup class="fn"><a href="#src-80" data-n="80">80</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-10" data-n="10">10</a></sup></li>
+<li><strong>Fotoautomat</strong>, France. Has restored and rebuilt booths since 2007, in Paris, Nantes and Prague.<sup class="fn"><a href="#src-77" data-n="77">77</a></sup></li>
+<li><strong>Autophoto</strong>, United States. Bre Conley found a 1968 booth in a thrift store in 2009. She now owns about 50, with 20 running in seven states, and opened a booth museum in New York.<sup class="fn"><a href="#src-37" data-n="37">37</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-48" data-n="48">48</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-81" data-n="81">81</a></sup></li>
+<li><strong>Photomatica</strong>, United States. Rents and restores booths, and runs three small museums.<sup class="fn"><a href="#src-5" data-n="5">5</a></sup></li>
+</ul>
+<p>In August 2025 the people who do this held an International Photobooth Convention in New York for the machine's hundredth birthday.<sup class="fn"><a href="#src-37" data-n="37">37</a></sup></p>
+<h3 id="what-does-it-cost-to-use-an-analog-photo-booth">What does it cost to use an analog photo booth?<a class="anchor" href="#what-does-it-cost-to-use-an-analog-photo-booth" aria-label="Link to this">#</a></h3>
+<p>About $5 a strip in the United States, sometimes more with a card.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-78" data-n="78">78</a></sup></p>
+<h3 id="where-can-you-find-one">Where can you find one?<a class="anchor" href="#where-can-you-find-one" aria-label="Link to this">#</a></h3>
+<p>Photobooth.net, run by two enthusiasts, keeps a directory, along with an index of booths in films.<sup class="fn"><a href="#src-10" data-n="10">10</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-82" data-n="82">82</a></sup></p>
+<p>They tend to be in bars, hotel lobbies, independent cinemas and arcades.</p></section><section id="keeping" class="allsec"><p class="readmeta">Chapter 10</p><h1>Keeping a strip</h1><p class="short"><strong>The short version:</strong> A black-and-white chemical strip is a real silver photograph and can outlast you. A color strip from a digital booth is dye on paper and is more delicate. Either way: let it dry, keep it out of the sun, don't laminate it, and scan it.</p>
+<h3 id="how-long-do-photo-booth-pictures-last">How long do photo booth pictures last?<a class="anchor" href="#how-long-do-photo-booth-pictures-last" aria-label="Link to this">#</a></h3>
+<p>It depends which kind you have.</p>
+<p><strong>Chemical black and white.</strong> The image is silver, the most stable thing photographs are made of. Black-and-white prints generally outlast color ones.<sup class="fn"><a href="#src-83" data-n="83">83</a></sup> The weak point is the processing. A booth rinses each strip for a few seconds, and chemistry left in the paper can stain or fade it years later.<sup class="fn"><a href="#src-84" data-n="84">84</a></sup> Plenty of people have strips from decades ago that look as fresh as the day they dropped out of the slot.<sup class="fn"><a href="#src-30" data-n="30">30</a></sup></p>
+<p><strong>Digital color.</strong> These are dye prints, and dyes fade in light. One longevity researcher noted that prints of this kind couldn't survive the heat of the standard aging test, so their long-term life is simply not known.<sup class="fn"><a href="#src-85" data-n="85">85</a></sup></p>
+<p><strong>Sticker sheets and thermal prints</strong> are the most fragile. Thermal paper reacts to light, heat and rubbing.<sup class="fn"><a href="#src-86" data-n="86">86</a></sup></p>
+<h3 id="what-should-you-do-with-a-wet-strip">What should you do with a wet strip?<a class="anchor" href="#what-should-you-do-with-a-wet-strip" aria-label="Link to this">#</a></h3>
+<p>Hold it by the edges and let it dry in the air before it goes anywhere. A damp strip in a wallet or a pocket sticks to whatever it touches.</p>
+<h3 id="how-should-you-store-photo-booth-strips">How should you store photo booth strips?<a class="anchor" href="#how-should-you-store-photo-booth-strips" aria-label="Link to this">#</a></h3>
+<p>The way archives store any photograph.</p>
+<ul>
+<li><strong>In a sleeve.</strong> Uncoated polyester, polyethylene or polypropylene, or acid-free paper.<sup class="fn"><a href="#src-87" data-n="87">87</a></sup></li>
+<li><strong>Cool, dry and dark.</strong> Light is what fades prints, so the ones you care about shouldn't live on the fridge.<sup class="fn"><a href="#src-88" data-n="88">88</a></sup></li>
+<li><strong>No tape, no glue, no lamination.</strong> Adhesives stain and can't be undone.<sup class="fn"><a href="#src-86" data-n="86">86</a></sup></li>
+<li><strong>Display a copy.</strong> Florida's state archives give that advice for any photo you'd miss.<sup class="fn"><a href="#src-83" data-n="83">83</a></sup></li>
+</ul>
+<h3 id="should-you-scan-them">Should you scan them?<a class="anchor" href="#should-you-scan-them" aria-label="Link to this">#</a></h3>
+<p>Yes, and for a chemical strip it matters more than usual, because there's no negative and no file. The strip is the only one.<sup class="fn"><a href="#src-25" data-n="25">25</a></sup></p>
+<h3 id="are-old-photo-booth-pictures-worth-anything">Are old photo booth pictures worth anything?<a class="anchor" href="#are-old-photo-booth-pictures-worth-anything" aria-label="Link to this">#</a></h3>
+<p>Mostly to the people in them. But there's a real collecting field in anonymous strips, which turn up in flea markets and estate boxes. Nakki Goranin gathered them for a book, <em>American Photobooth</em>, and her own booth self-portraits are in the International Center of Photography in New York.<sup class="fn"><a href="#src-17" data-n="17">17</a></sup></p>
+<p>The Henry Ford museum in Michigan holds booth pictures as social history: what ordinary people looked like when no photographer was telling them what to do.<sup class="fn"><a href="#src-34" data-n="34">34</a></sup></p></section><section id="odd" class="allsec"><p class="readmeta">Chapter 11</p><h1>The odd stuff</h1><p class="short"><strong>The short version:</strong> A French novelist spent a year collecting torn-up booth photos of one stranger, and it became a film. The inventor of the four-pose strip is also credited with the claw machine. And a state fair booth lies about how slow it is.</p>
+<h3 id="is-the-photo-booth-story-in-am-lie-true">Is the photo booth story in Amélie true?<a class="anchor" href="#is-the-photo-booth-story-in-am-lie-true" aria-label="Link to this">#</a></h3>
+<p>The collecting is. In the early 1980s the writer Michel Folco went around the photo booths of Paris railway stations picking up the pictures people had torn up and thrown away, and pasting them into an album.<sup class="fn"><a href="#src-49" data-n="49">49</a></sup><sup class="fn"><span class="fc" aria-hidden="true">,</span><a href="#src-89" data-n="89">89</a></sup></p>
+<p>He kept finding the same man, over and over, in booths all over the city, always torn up. It became, in his words, a total mania that lasted a year.<sup class="fn"><a href="#src-90" data-n="90">90</a></sup> He told the director Jean-Pierre Jeunet about it, and lent him the album when the film was being made.<sup class="fn"><a href="#src-90" data-n="90">90</a></sup></p>
+<p>In the film the stranger turns out to be the repairman, testing his machines.</p>
+<h3 id="which-films-have-photo-booths-in-them">Which films have photo booths in them?<a class="anchor" href="#which-films-have-photo-booths-in-them" aria-label="Link to this">#</a></h3>
+<p>A great many. Photobooth.net keeps an index of them, and calls <em>Amélie</em> perhaps the only feature in which the booth drives the plot.<sup class="fn"><a href="#src-82" data-n="82">82</a></sup> The strip scene in <em>Buffalo '66</em> is the other one people bring up.<sup class="fn"><a href="#src-91" data-n="91">91</a></sup></p>
+<h3 id="did-the-man-behind-the-four-pose-strip-invent-the-claw-machine">Did the man behind the four-pose strip invent the claw machine?<a class="anchor" href="#did-the-man-behind-the-four-pose-strip-invent-the-claw-machine" aria-label="Link to this">#</a></h3>
+<p><em>Time</em> said so. In a 1934 profile of William Rabkin, whose company made the Photomatic, the magazine credited him with the arcade digger too.<sup class="fn"><a href="#src-92" data-n="92">92</a></sup> The fuller story of that machine is in <a href="https://claw.cold.fyi/">The Claw</a>.</p>
+<h3 id="has-a-photo-booth-ever-caught-a-criminal">Has a photo booth ever caught a criminal?<a class="anchor" href="#has-a-photo-booth-ever-caught-a-criminal" aria-label="Link to this">#</a></h3>
+<p>Early and by accident. An old newspaper item reported that a booth at a county fair had "become a detective agency" after a wanted man had his picture taken in it.<sup class="fn"><a href="#src-9" data-n="9">9</a></sup></p>
+<p>The mug-shot trade was deliberate. Auto-Photo sold a curtainless booth to police departments and prisons that printed a number next to each frame.<sup class="fn"><a href="#src-15" data-n="15">15</a></sup></p>
+<h3 id="who-else-sat-in-one">Who else sat in one?<a class="anchor" href="#who-else-sat-in-one" aria-label="Link to this">#</a></h3>
+<p>John Lennon and Yoko Ono, and John and Jacqueline Kennedy, according to the gallery that mounted the centenary show.<sup class="fn"><a href="#src-12" data-n="12">12</a></sup> Booth strips of the famous exist for the same reason as everybody else's: for most of the century it was the cheapest portrait there was.</p>
+<h3 id="why-does-one-booth-claim-to-take-six-and-a-half-minutes">Why does one booth claim to take six and a half minutes?<a class="anchor" href="#why-does-one-booth-claim-to-take-six-and-a-half-minutes" aria-label="Link to this">#</a></h3>
+<p>Its owner would sooner you were pleasantly surprised. The chemical booths at the Minnesota State Fair take about three minutes, and the signs say six and a half.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup> Thousands of people line up for them every year anyway, at $5 a strip.<sup class="fn"><a href="#src-22" data-n="22">22</a></sup></p></section><section class="refs"><h2>Every source</h2><ol><li id="src-1" value="1"><a href="https://panmodern.com/photobooth.htm" rel="noopener" target="_blank">Mark Bloch: Behind the curtain, a history of the photobooth</a></li><li id="src-2" value="2"><a href="https://luminous-lint.com/app/image/045507241841584110705359/" rel="noopener" target="_blank">Luminous-Lint: Tintype from an Enjalbert automatic machine</a></li><li id="src-3" value="3"><a href="https://en.wikipedia.org/wiki/Photo_booth" rel="noopener" target="_blank">Wikipedia: Photo booth</a></li><li id="src-4" value="4"><a href="https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/" rel="noopener" target="_blank">Print Magazine: Steven Heller&#x27;s evolution - lights, camera</a></li><li id="src-5" value="5"><a href="https://www.getty.edu/news/photo-booths-history" rel="noopener" target="_blank">Getty: The art of photo booths</a></li><li id="src-6" value="6"><a href="https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-plate-era/passport-photo-machine/" rel="noopener" target="_blank">Swiss Camera Museum: Passport photo machine</a></li><li id="src-7" value="7"><a href="https://www.photohistory-sussex.co.uk/AutoPortraitsDudkin.htm" rel="noopener" target="_blank">Sussex PhotoHistory: Automatic portraits and the sticky backs studio</a></li><li id="src-8" value="8"><a href="https://en.wikipedia.org/wiki/Anatol_Josepho" rel="noopener" target="_blank">Wikipedia: Anatol Josepho</a></li><li id="src-9" value="9"><a href="https://tedium.co/2017/06/01/photo-processing-history-mainstream-phenomenon/" rel="noopener" target="_blank">Tedium: How photo processing went mainstream</a></li><li id="src-10" value="10"><a href="https://atlasobscura.com/articles/analog-photo-booth-disappearing-maintenance-film" rel="noopener" target="_blank">Atlas Obscura: The last of the analog photo booths</a></li><li id="src-11" value="11"><a href="https://jewishjournal.com/los_angeles/217395/anatol-josepho-immigrant-introduced-us-selfie/" rel="noopener" target="_blank">Jewish Journal: Anatol Josepho, the immigrant who introduced us to the selfie</a></li><li id="src-12" value="12"><a href="https://artblart.com/tag/photobooth/" rel="noopener" target="_blank">Art Blart: Strike a Pose! 100 Years of the Photobooth, The Photographers&#x27; Gallery</a></li><li id="src-13" value="13"><a href="https://artreview.com/how-we-were-drawn-into-the-photo-booth-opinion-rosalind-jana/" rel="noopener" target="_blank">ArtReview: How we were drawn into the photo booth</a></li><li id="src-14" value="14"><a href="https://blogs.timesofisrael.com/treasure-trove-the-original-selfie-machine-turns-100/" rel="noopener" target="_blank">The Times of Israel: The original selfie machine turns 100</a></li><li id="src-15" value="15"><a href="https://manchesterinklink.com/my-life-in-a-photo-automat-4-different-poses-for-25%c2%a2/" rel="noopener" target="_blank">Manchester Ink Link: My life in a photo automat</a></li><li id="src-16" value="16"><a href="https://www.bruzz.be/en/culture/art-books/pictures-made-machine-2012-06-21" rel="noopener" target="_blank">Bruzz: Pictures made by machine (2012)</a></li><li id="src-17" value="17"><a href="https://www.smithsonianmag.com/arts-culture/four-for-a-quarter-7651349/" rel="noopener" target="_blank">Smithsonian Magazine: Four for a quarter</a></li><li id="src-18" value="18"><a href="https://uncommonwealth.lva.virginia.gov/blog/2021/07/14/yesterdays-selfies/" rel="noopener" target="_blank">Library of Virginia: Yesterday&#x27;s selfies</a></li><li id="src-19" value="19"><a href="https://www.taylorfrancis.com/chapters/mono/10.4324/9780429026829-8/hatry-turns-40-chris-swinson" rel="noopener" target="_blank">Chris Swinson: Share Trading, Fraud and the Crash of 1929 - Hatry turns 40 (abstract)</a></li><li id="src-20" value="20"><a href="https://en.wikipedia.org/wiki/Clarence_Hatry" rel="noopener" target="_blank">Wikipedia: Clarence Hatry</a></li><li id="src-21" value="21"><a href="https://research.gold.ac.uk/35115/8/Famzine%203%202023%20Special%20Edition%20for%20IPC%20%28autofoto%20article%29.pdf" rel="noopener" target="_blank">Goldsmiths, University of London: Autofoto (Famzine, 2023)</a></li><li id="src-22" value="22"><a href="https://www.startribune.com/minnesota-state-fair-old-school-photo-booth/601463289" rel="noopener" target="_blank">Star Tribune: Fans line up for Minnesota&#x27;s old-school photo booth</a></li><li id="src-23" value="23"><a href="https://www.atlantamagazine.com/news-culture-articles/these-atlanta-photo-booths-print-film-not-digital-strips-in-minutes/" rel="noopener" target="_blank">Atlanta Magazine: These Atlanta photo booths print film, not digital</a></li><li id="src-24" value="24"><a href="https://www.adorama.com/alc/analog-photobooths-vintage-memory-makers" rel="noopener" target="_blank">Adorama: Analog photobooths, vintage memory makers</a></li><li id="src-25" value="25"><a href="https://blog.fractureme.com/the-original-selfie-photo-booths/" rel="noopener" target="_blank">Fracture: The original selfie, photo booths</a></li><li id="src-26" value="26"><a href="https://www.freestylephoto.com/static/pdf/product_pdf/foma/FOMA_PAPER_PHOTO_BOOTH_SETUP.pdf" rel="noopener" target="_blank">Freestyle Photo: Foma 312 paper photo booth setup (PDF)</a></li><li id="src-27" value="27"><a href="https://www.photrio.com/forum/threads/b-w-positive-from-colour-paper-in-b-w-photo-booth.86768/latest" rel="noopener" target="_blank">Photrio forum: Black and white positives in a photo booth</a></li><li id="src-28" value="28"><a href="https://gazettenet.com/?p=24849" rel="noopener" target="_blank">Daily Hampshire Gazette: The Thornes photo booth</a></li><li id="src-29" value="29"><a href="https://www.capturemag.com.au/news/the-time-machines-inside-melbourne-s-last-analogue-photo-booths" rel="noopener" target="_blank">Capture Magazine: Inside Melbourne&#x27;s last analogue photo booths</a></li><li id="src-30" value="30"><a href="https://www.35mmc.com/01/02/2022/positive-memories-creating-positive-images-inspired-by-the-photobooth-process-by-andy-smale/" rel="noopener" target="_blank">35mmc: Creating positive images inspired by the photobooth process</a></li><li id="src-31" value="31"><a href="https://patrickdodson.substack.com/p/long-live-analog-photobooths" rel="noopener" target="_blank">Patrick Dodson: Long live analog photobooths</a></li><li id="src-32" value="32"><a href="https://www.massillonmuseum.org/assets/PDFs/PhotoBooth.pdf" rel="noopener" target="_blank">Massillon Museum: Snap! In the photobooth with Andy Warhol and friends (PDF)</a></li><li id="src-33" value="33"><a href="https://www.wikiwand.com/en/articles/International_Mutoscope_Reel_Company" rel="noopener" target="_blank">Wikiwand: International Mutoscope Reel Company</a></li><li id="src-34" value="34"><a href="https://ophelia.sdsu.edu:8443/henryford_org/06-15-2014/exhibits/pic/2010/10_jan.asp.html" rel="noopener" target="_blank">The Henry Ford: Photobooth pictures from the collections</a></li><li id="src-35" value="35"><a href="https://raccoon-herring-tcj3.squarespace.com/analog-photo-booth" rel="noopener" target="_blank">Photomatica: Analog photo booths, Model 9 and Model 11</a></li><li id="src-36" value="36"><a href="https://www.timeout.com/los-angeles/news/l-a-s-new-photo-booth-museum-captures-a-different-era-of-selfies-071725" rel="noopener" target="_blank">Time Out Los Angeles: L.A.&#x27;s new photo booth museum</a></li><li id="src-37" value="37"><a href="https://lenscratch.com/?p=200936" rel="noopener" target="_blank">Lenscratch: 100 years of the photobooth - celebrating vintage analog photobooths</a></li><li id="src-38" value="38"><a href="https://junkjournalclub.substack.com/p/we-gotta-save-the-analog-photobooth" rel="noopener" target="_blank">Junk Journal Club: We gotta save the analog photobooth</a></li><li id="src-39" value="39"><a href="https://www.metmuseum.org/art/collection/search/267417" rel="noopener" target="_blank">The Metropolitan Museum of Art: Andy Warhol, Photobooth Self-Portrait</a></li><li id="src-40" value="40"><a href="https://www.atlasobscura.com/articles/passport-photos-history-development-regulation-mugshots" rel="noopener" target="_blank">Atlas Obscura: The history of passport photos</a></li><li id="src-41" value="41"><a href="https://open.endole.co.uk/insight/brand/247700-photo-me-by-me" rel="noopener" target="_blank">Endole: Photo-Me by ME</a></li><li id="src-42" value="42"><a href="https://en.wikipedia.org/wiki/ME_Group" rel="noopener" target="_blank">Wikipedia: ME Group</a></li><li id="src-43" value="43"><a href="https://www.vendingtimes.com/news/me-group-expands-photobooths-laundry-machines-more/" rel="noopener" target="_blank">Vending Times: ME Group expands photobooths, laundry machines and more (2023)</a></li><li id="src-44" value="44"><a href="https://www.gov.uk/government/publications/passport-photos-guide-for-photographers/guidance-for-photographers" rel="noopener" target="_blank">GOV.UK: Passport photos, guidance for photographers</a></li><li id="src-45" value="45"><a href="https://me-group.com/me-group-services/" rel="noopener" target="_blank">ME Group: Services</a></li><li id="src-46" value="46"><a href="https://fstoppers.com/portraits/why-passport-photo-rules-are-so-strict-biometric-science-boring-picture-904381" rel="noopener" target="_blank">Fstoppers: Why passport photo rules are so strict</a></li><li id="src-47" value="47"><a href="https://www.gov.uk/photos-for-passports/digital-photo-rules" rel="noopener" target="_blank">GOV.UK: Get a passport photo, digital photos</a></li><li id="src-48" value="48"><a href="https://www.nbcnews.com/news/us-news/photo-booth-turning-100-meet-people-keeping-alive-rcna184424" rel="noopener" target="_blank">NBC News: The photo booth is turning 100. Meet the people keeping it alive</a></li><li id="src-49" value="49"><a href="https://www.slate.fr/story/160564/histoire-merveilleuse-photomaton" rel="noopener" target="_blank">Slate.fr: La fabuleuse histoire du Photomaton</a></li><li id="src-50" value="50"><a href="https://artdaily.com/news/59884/Photo-Booth-Art--The-Aesthetics-behind-the-Curtain--from-the-Surrealists-to-Rainer-and-Warhol-at-Kunst-Haus-Wien" rel="noopener" target="_blank">Artdaily: Photo Booth Art at Kunst Haus Wien</a></li><li id="src-51" value="51"><a href="https://artblart.com/2012/05/18/" rel="noopener" target="_blank">Art Blart: Behind the Curtain, Musee de l&#x27;Elysee, Lausanne</a></li><li id="src-52" value="52"><a href="https://www.nippon.com/articles/-/19469" rel="noopener" target="_blank">Nippon.com: Purikura</a></li><li id="src-53" value="53"><a href="https://guidable.co/?p=114483" rel="noopener" target="_blank">Guidable: Purikura, the story behind the Japanese photo booths</a></li><li id="src-54" value="54"><a href="https://taipeitimes.com/News/biz/archives/2020/08/02/2003740964" rel="noopener" target="_blank">Taipei Times (AFP): Surviving selfies, Japan&#x27;s purikura photo booths cling on</a></li><li id="src-55" value="55"><a href="https://www.taylorfrancis.com/books/9780203884317/chapters/10.4324/9780203884317-9" rel="noopener" target="_blank">Taylor &amp; Francis: Purikura as visual archiving among Japanese schoolgirls (abstract)</a></li><li id="src-56" value="56"><a href="https://photoguide.jp/txt/Print_Club" rel="noopener" target="_blank">PhotoGuide Japan: Print Club, by Philbert Ono (1997)</a></li><li id="src-57" value="57"><a href="https://www.malaymail.com/news/life/2020/07/30/surviving-selfies-japans-purikura-photo-booths-cling-on/1889639" rel="noopener" target="_blank">Malay Mail (AFP): Japan&#x27;s purikura photo booths cling on</a></li><li id="src-58" value="58"><a href="https://www.nationthailand.com/news/world/40055882" rel="noopener" target="_blank">The Nation (Jiji Press): Purikura photo sticker machines evolving 30 years on</a></li><li id="src-59" value="59"><a href="https://scmp.com/lifestyle/entertainment/article/3095758/humble-photo-booth-still-loved-forget-selfie-purikura" rel="noopener" target="_blank">South China Morning Post: The humble photo booth is still loved</a></li><li id="src-60" value="60"><a href="https://sega.fandom.com/wiki/Print_Club" rel="noopener" target="_blank">Sega Wiki: Print Club</a></li><li id="src-61" value="61"><a href="https://soranews24.com/2021/08/19/a-history-of-japanese-schoolgirls-purikura-sticker-booth-trends/" rel="noopener" target="_blank">SoraNews24: A history of Japanese schoolgirls&#x27; purikura trends</a></li><li id="src-62" value="62"><a href="https://s3.cad.rit.edu/ipi-assets/publications/dp3_guide.pdf" rel="noopener" target="_blank">Image Permanence Institute: Digital print preservation guide (PDF)</a></li><li id="src-63" value="63"><a href="https://www.nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints" rel="noopener" target="_blank">Northeast Document Conservation Center: Creating long-lasting inkjet prints</a></li><li id="src-64" value="64"><a href="https://www.ibisworld.com/united-states/industry/photo-booth-rental/6370" rel="noopener" target="_blank">IBISWorld: Photo booth rental in the US</a></li><li id="src-65" value="65"><a href="https://bridebook.com/uk/article/wedding-photo-booth-hire" rel="noopener" target="_blank">Bridebook: Wedding photo booth hire</a></li><li id="src-66" value="66"><a href="https://www.mordorintelligence.com/industry-reports/photo-booth-market" rel="noopener" target="_blank">Mordor Intelligence: Photo booth market</a></li><li id="src-67" value="67"><a href="https://www.easyweddings.com.au/articles/photo-booth/" rel="noopener" target="_blank">Easy Weddings: What you need to know about hiring a photo booth</a></li><li id="src-68" value="68"><a href="https://en.koreadaily.com/?p=17565" rel="noopener" target="_blank">Korea JoongAng Daily: Why photo booths are so popular in Korea</a></li><li id="src-69" value="69"><a href="https://www.koreaherald.com/article/10503226" rel="noopener" target="_blank">The Korea Herald: With tiny photos, Koreans turn moments into memories</a></li><li id="src-70" value="70"><a href="https://www.koreaherald.com/view.php?ud=20230406000822" rel="noopener" target="_blank">The Korea Herald: Self-service instant photo studios (2023)</a></li><li id="src-71" value="71"><a href="https://www.sbs.com.au/language/korean/en/article/making-memories-retro-trend-from-korea-a-hit-among-australias-digital-savvy-youth/t7wm2kf6k" rel="noopener" target="_blank">SBS Korean: A retro trend from Korea is a hit in Australia</a></li><li id="src-72" value="72"><a href="https://asianews.network/instant-photos-make-comeback-in-south-korea" rel="noopener" target="_blank">Asia News Network: Instant photos make comeback in South Korea</a></li><li id="src-73" value="73"><a href="https://en.bizhankook.com/articles/29706.html" rel="noopener" target="_blank">Bizhankook: The self-photo studio boom cools</a></li><li id="src-74" value="74"><a href="https://www.asiae.co.kr/en/article/2026021709433718191" rel="noopener" target="_blank">Asia Economy: Now there are more shops than customers (2026)</a></li><li id="src-75" value="75"><a href="https://en.koreadaily.com/?p=36275" rel="noopener" target="_blank">Korea Daily: Hallyu-fueled K-photo booths are gaining popularity</a></li><li id="src-76" value="76"><a href="https://www.autophoto.org/about" rel="noopener" target="_blank">Autophoto: About</a></li><li id="src-77" value="77"><a href="https://fotoautomat.fr/en/" rel="noopener" target="_blank">Fotoautomat: Restoring and maintaining vintage photobooths</a></li><li id="src-78" value="78"><a href="https://nwexaminer.com/p/hoxton-hotel-hosts-rare-old-time" rel="noopener" target="_blank">Northwest Examiner: Hoxton Hotel hosts rare old-time photo booth (2026)</a></li><li id="src-79" value="79"><a href="https://repairmag.substack.com/p/long-live-the-photo-booth" rel="noopener" target="_blank">Repair World Magazine: Long live the photo booth</a></li><li id="src-80" value="80"><a href="https://merino.squarespace.com/blog/photoautomat" rel="noopener" target="_blank">Kulturspace: The vintage selfie, Berlin&#x27;s Photoautomat booths</a></li><li id="src-81" value="81"><a href="https://petapixel.com/2025/12/11/vintage-analog-photo-booth-museum-in-new-york-is-full-of-nostalgia" rel="noopener" target="_blank">PetaPixel: A vintage analog photo booth museum in New York (2025)</a></li><li id="src-82" value="82"><a href="https://www.photobooth.net/movies_tv/index.php?movieID=45" rel="noopener" target="_blank">Photobooth.net: Photobooths in movies and TV - Amelie</a></li><li id="src-83" value="83"><a href="https://dos.fl.gov/library-archives/archives/preserve/scrapbooks/photos/" rel="noopener" target="_blank">Florida Department of State, State Archives: Preserving photographs in scrapbooks</a></li><li id="src-84" value="84"><a href="https://www.photrio.com/forum/threads/photo-booth-process.65552/" rel="noopener" target="_blank">Photrio forum: Photo booth process</a></li><li id="src-85" value="85"><a href="https://shutterbug.com/node/372326" rel="noopener" target="_blank">Shutterbug: How long will your digital prints last?</a></li><li id="src-86" value="86"><a href="https://www.diyphotography.net/tips-thermal-printer-camera-photos-fading/" rel="noopener" target="_blank">DIY Photography: Thermal printer photos and fading</a></li><li id="src-87" value="87"><a href="https://psap.library.illinois.edu/format-id-guide/photoprint" rel="noopener" target="_blank">University of Illinois Preservation Self-Assessment Program: Photographic prints</a></li><li id="src-88" value="88"><a href="https://content.slq.qld.gov.au/sites/default/files/Caring%20for%20your%20collections%20-%20Digital%20prints_2025.pdf" rel="noopener" target="_blank">State Library of Queensland: Caring for your collections - digital prints (PDF)</a></li><li id="src-89" value="89"><a href="https://www.konbini.com/popculture/lhistoire-derriere-linconnu-du-photomaton-qui-a-inspire-nino-dans-amelie-poulain/" rel="noopener" target="_blank">Konbini: The unknown man of the photo booth who inspired Amelie</a></li><li id="src-90" value="90"><a href="https://leila-antakly.squarespace.com/home/2019/11/20/like-amelie-poulain" rel="noopener" target="_blank">Leila Antakly: Like Amelie Poulain</a></li><li id="src-91" value="91"><a href="https://www.euronews.com/culture/2026/07/08/once-the-curtain-is-drawn-freedom-is-absolute-the-magic-and-mystery-of-old-photo-booths" rel="noopener" target="_blank">Euronews: The magic and mystery of old photo booths (2026)</a></li><li id="src-92" value="92"><a href="https://www.collectorsweekly.com/stories/18939-photomatic-photographs-by-mutoscope-coll" rel="noopener" target="_blank">Collectors Weekly: Photomatic photographs by Mutoscope</a></li></ol></section></main></div><footer class="foot"><div class="foot-in"><p class="k">More deep dives from cold.fyi</p><ul class="sis"><li><a href="https://deepdive.cold.fyi/">Deepdive</a> <span>- every deep dive in one pool</span></li><li><a href="https://mirrorball.cold.fyi/">The Mirror Ball</a> <span>- how mirror balls work</span></li><li><a href="https://jukebox.cold.fyi/">The Jukebox</a> <span>- who owned the jukebox and who got paid</span></li><li><a href="https://multiplex.cold.fyi/">The Multiplex</a> <span>- how movies get made and shown</span></li><li><a href="https://animatronic.cold.fyi/">The Animatronic</a> <span>- who built the robots and why they stopped</span></li><li><a href="https://organ.cold.fyi/">The Organ</a> <span>- who plays the music at a ballgame</span></li><li><a href="https://ghostlight.cold.fyi/">The Ghost Light</a> <span>- why theaters are afraid of the dark</span></li><li><a href="https://announcer.cold.fyi/">The Announcer</a> <span>- the voices of trains, airports and clocks</span></li><li><a href="https://ringtone.cold.fyi/">The Ringtone</a> <span>- how phones learned to sing</span></li><li><a href="https://click.cold.fyi/">The Click</a> <span>- who keeps the time</span></li><li><a href="https://horn.cold.fyi/">The Horn</a> <span>- who honks, and what it means</span></li><li><a href="https://banned.cold.fyi/">Banned in Boston</a> <span>- strange Massachusetts laws, checked</span></li><li><a href="https://laugh.cold.fyi/">The Laugh</a> <span>- how laugh tracks and audiences work</span></li><li><a href="https://countdown.cold.fyi/">The Countdown</a> <span>- why we count backward</span></li><li><a href="https://jingle.cold.fyi/">The Jingle</a> <span>- how radio jingles work</span></li><li><a href="https://truck.cold.fyi/">The Truck</a> <span>- how ice cream truck music works</span></li><li><a href="https://testcard.cold.fyi/">The Test Card</a> <span>- what TV showed when nothing was on</span></li><li><a href="https://chime.cold.fyi/">The Chime</a> <span>- how short sounds work</span></li><li><a href="https://library.cold.fyi/">The Library</a> <span>- how library music works</span></li><li><a href="https://hold.cold.fyi/">The Hold</a> <span>- how hold music works</span></li><li><a href="https://mic.cold.fyi/">The Mic</a> <span>- how microphones work</span></li><li><a href="https://fog.cold.fyi/">The Fog</a> <span>- how stage fog and haze work</span></li><li><a href="https://alarm.cold.fyi/">The Alarm</a> <span>- how cities raise the alarm</span></li><li><a href="https://rider.cold.fyi/">The Rider</a> <span>- what&#x27;s really in an artist rider</span></li><li><a href="https://screen.cold.fyi/">The Screen</a> <span>- how screens and show visuals work</span></li><li><a href="https://tape.cold.fyi/">The Tape</a> <span>- how magnetic tape works</span></li><li><a href="https://neon.cold.fyi/">The Neon</a> <span>- how signs light up the world</span></li><li><a href="https://merch.cold.fyi/">The Merch</a> <span>- the band t-shirt economy</span></li><li><a href="https://split.cold.fyi/">The Split</a> <span>- how a song gets paid</span></li><li><a href="https://flyer.cold.fyi/">The Flyer</a> <span>- gig posters and party flyers</span></li><li><a href="https://stack.cold.fyi/">The Stack</a> <span>- how sound systems work</span></li><li><a href="https://run.cold.fyi/">The Run</a> <span>- how touring works</span></li><li><a href="https://exit.cold.fyi/">The Exit</a> <span>- the American highway exit and the strip mall</span></li><li><a href="https://finale.cold.fyi/">The Finale</a> <span>- how fireworks work</span></li><li><a href="https://beam.cold.fyi/">The Beam</a> <span>- how lasers work</span></li><li><a href="https://noise.cold.fyi/">The Noise</a> <span>- every sound in a city</span></li><li><a href="https://wristband.cold.fyi/">The Wristband</a> <span>- how music festivals work</span></li><li><a href="https://showfile.cold.fyi/">The Show File</a> <span>- how a dance music show is made</span></li><li><a href="https://flip.cold.fyi/">The Flip</a> <span>- how sampling works</span></li><li><a href="https://groove.cold.fyi/">The Groove</a> <span>- how a vinyl record is made</span></li><li><a href="https://radiowheel.cold.fyi/">The Radio Wheel</a> <span>- every GTA radio station, song and talk show</span></li><li><a href="https://polo.cold.fyi/">Polo</a> <span>- how Coachella works</span></li><li><a href="https://lastcall.cold.fyi/">Last Call</a> <span>- how nightlife works</span></li><li><a href="https://tickets.cold.fyi/">The Ticket</a> <span>- how a concert ticket gets from artist to fan</span></li><li><a href="https://airwaves.cold.fyi/">The Airwaves</a> <span>- every radio signal over a city</span></li><li><a href="https://streetcode.cold.fyi/">Street Code</a> <span>- every mark on the street</span></li><li><a href="https://works.cold.fyi/">How a City Works</a> <span>- the systems under every street</span></li><li><a href="https://penamnesty.cold.fyi/">The Pens Went Away</a> <span>- pharma swag</span></li></ul>
+<p>made with &lt;3 in boston · <a href="https://thirdpolararch.com">Third Polar Arch</a> · Independent. Not affiliated with any maker, operator, museum, passport office or artist named here. General information. Passport photo rules differ by country and change.
+<a href="/corrections/">Corrections</a> · <a href="/sources/">All 92 sources</a> · <a href="/llms.txt">llms.txt</a> · <a href="mailto:hello@thirdpolararch.com?subject=photobooth.cold.fyi">hello@thirdpolararch.com</a></p><span class="use-note">An independent research project. Sources are linked so you can check them. We get things wrong sometimes, so check anything important before you rely on it. <a href="/about/">About this site</a>.</span><span class="px-note">A Meta pixel counts visits from our ads - <a href="https://thirdpolararch.com/privacy">what we collect</a>.</span></div></footer>
+<script>(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var all = function (sel, root) { return [].slice.call((root || document).querySelectorAll(sel)); };
+  var norm = function (s) { return (s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  function readJSON(id) { try { return JSON.parse($(id).textContent); } catch (e) { return null; } }
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+
+  /* theme: system by default, remembered per viewer */
+  var tb = $("theme-btn"), root = document.documentElement;
+  function isDark() { var t = root.dataset.theme; return t ? t === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches; }
+  function label() { if (tb) tb.textContent = isDark() ? "Curtain open" : "Curtain closed"; }
+  if (tb) { label(); tb.addEventListener("click", function () { var n = isDark() ? "light" : "dark"; root.dataset.theme = n; store("photobooth-theme", n); label(); }); }
+
+  /* reading progress */
+  var pr = $("progress");
+  if (pr) window.addEventListener("scroll", function () {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    pr.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + "%";
+  }, { passive: true });
+
+  /* footnotes: hover or focus shows the source title */
+  all("sup.fn a").forEach(function (a) {
+    var li = $("src-" + a.dataset.n); if (li) a.title = li.textContent.trim();
+  });
+
+  /* chip groups + search filter helper */
+  function filter(input, chipsSel, items, attrS, attrK) {
+    var q = $(input), k = "", chips = all(chipsSel);
+    function go() {
+      var t = norm(q ? q.value.trim() : ""), n = 0;
+      items.forEach(function (el) {
+        var m = (!t || norm(el.dataset[attrS] || el.textContent).indexOf(t) > -1) && (!k || el.dataset[attrK] === k);
+        el.classList.toggle("hide", !m); if (m) n++;
+      });
+      return n;
+    }
+    chips.forEach(function (b) { b.addEventListener("click", function () { k = b.dataset[attrK]; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); after(go()); }); });
+    var cnt = null, after = function (n) { if (cnt) cnt.textContent = n + " of " + items.length; };
+    if (q) q.addEventListener("input", function () { after(go()); });
+    return function (c) { cnt = c; after(go()); };
+  }
+  [["bo", "#booths"], ["nu", "#numbers"]].forEach(function (t) {
+    var rows = all("#" + t[0] + "-list tr");
+    if (rows.length) filter(t[0] + "-q", t[1] + " .chips button", rows, "s", "k")($(t[0] + "-cnt"));
+  });
+  var gl = all("#gl-list li");
+  if (gl.length) filter("gl-q", "#glossary .chips button", gl, "s", "x")(null);
+  var tl = all("#tl-list li");
+  if (tl.length) filter(null, "#timeline .chips button", tl, "s", "era")(null);
+
+  /* the booth: four flashes, then the strip develops and drops out. By default it draws a sitter; with permission it uses the camera, and nothing leaves the device. */
+  (function () {
+    var c = document.getElementById("pb-c"); if (!c) return;
+    var g = c.getContext("2d"), go = document.getElementById("pb-go"), cam = document.getElementById("pb-cam"), out = document.getElementById("pb-o"), fl = document.getElementById("pb-f"), slot = document.getElementById("pb-s");
+    var FW = 150, FH = 112, M = 9, W = FW + M * 2, H = (FH + M) * 4 + M, busy = false, video = null, frames = [], calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    c.width = W; c.height = H;
+    function say(t) { out.textContent = t; }
+    function rnd(a, b) { return a + Math.random() * (b - a); }
+    function sitter() {
+      var f = document.createElement("canvas"); f.width = FW; f.height = FH; var x = f.getContext("2d");
+      x.fillStyle = "#8d8d8d"; x.fillRect(0, 0, FW, FH);
+      for (var i = 0; i < 9; i++) { x.fillStyle = i % 2 ? "#7b7b7b" : "#9a9a9a"; x.fillRect(i * 18, 0, 9, FH); }
+      var cx = FW / 2 + rnd(-16, 16), cy = 52 + rnd(-6, 6), tilt = rnd(-.35, .35), look = rnd(-5, 5);
+      x.fillStyle = "#2b2b2b"; x.beginPath(); x.ellipse(cx, FH + 16, 52, 40, 0, 0, 7); x.fill();
+      x.save(); x.translate(cx, cy); x.rotate(tilt);
+      x.fillStyle = "#1a1a1a"; x.beginPath(); x.ellipse(0, -8, 31, 33, 0, 0, 7); x.fill();
+      x.fillStyle = "#e4e4e4"; x.beginPath(); x.ellipse(0, 0, 25, 30, 0, 0, 7); x.fill();
+      x.fillStyle = "#1a1a1a"; x.beginPath(); x.ellipse(0, -22, 26, 13, 0, Math.PI, 0); x.fill();
+      var k = Math.floor(rnd(0, 4));
+      x.fillStyle = "#111"; x.strokeStyle = "#111"; x.lineWidth = 2.2; x.lineCap = "round";
+      if (k === 1) { x.beginPath(); x.moveTo(-14 + look, -4); x.lineTo(-6 + look, -4); x.moveTo(6 + look, -4); x.lineTo(14 + look, -4); x.stroke(); }
+      else { x.beginPath(); x.arc(-10 + look, -4, 2.6, 0, 7); x.arc(10 + look, -4, 2.6, 0, 7); x.fill(); }
+      if (Math.random() < .35) { x.beginPath(); x.arc(-10 + look, -4, 7, 0, 7); x.moveTo(17 + look, -4); x.arc(10 + look, -4, 7, 0, 7); x.moveTo(-3 + look, -4); x.lineTo(3 + look, -4); x.stroke(); }
+      x.beginPath();
+      if (k === 0) x.arc(0, 8, 9, .15 * Math.PI, .85 * Math.PI); else if (k === 2) x.ellipse(0, 13, 5, 6, 0, 0, 7); else if (k === 3) { x.moveTo(-8, 12); x.lineTo(8, 12); } else x.arc(0, 18, 8, 1.15 * Math.PI, 1.85 * Math.PI);
+      x.stroke(); if (k === 2) { x.fillStyle = "#555"; x.fill(); }
+      x.restore(); return f;
+    }
+    function grab() {
+      if (!video) return sitter();
+      var f = document.createElement("canvas"); f.width = FW; f.height = FH; var x = f.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(FW / vw, FH / vh);
+      x.translate(FW, 0); x.scale(-1, 1); x.filter = "grayscale(1) contrast(1.25)"; x.drawImage(video, (FW - vw * s) / 2, (FH - vh * s) / 2, vw * s, vh * s); return f;
+    }
+    function paint(a) {
+      g.fillStyle = "#f3ead8"; g.fillRect(0, 0, W, H);
+      frames.forEach(function (f, i) {
+        var y = M + i * (FH + M); g.fillStyle = "#e6dcc6"; g.fillRect(M, y, FW, FH);
+        g.globalAlpha = a; g.drawImage(f, M, y); g.globalCompositeOperation = "multiply"; g.fillStyle = "#e8c9a0"; g.fillRect(M, y, FW, FH); g.globalCompositeOperation = "source-over"; g.globalAlpha = 1;
+      });
+    }
+    function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+    function run() {
+      if (busy) return; busy = true; frames = []; slot.classList.remove("out"); paint(0); var p = Promise.resolve();
+      for (var i = 0; i < 4; i++) (function (i) {
+        p = p.then(function () { say("Pose " + (i + 1) + " of 4"); return wait(calm ? 500 : 1100); }).then(function () { frames.push(grab()); fl.classList.add("on"); return wait(140); }).then(function () { fl.classList.remove("on"); return wait(300); });
+      })(i);
+      var T = ["Developer", "Water", "Bleach", "Water", "Clearing bath", "Water", "Toner", "Water"];
+      T.forEach(function (t, j) { p = p.then(function () { say(t); paint(j < 2 ? 0 : (j - 1) / 6); return wait(calm ? 200 : 620); }); });
+      p.then(function () { paint(1); slot.classList.add("out"); say("Still wet. The only copy."); busy = false; });
+    }
+    go.addEventListener("click", run);
+    cam.addEventListener("click", function () {
+      if (video) { video.srcObject.getTracks().forEach(function (t) { t.stop(); }); video = null; cam.textContent = "Use my camera"; say("Camera off."); return; }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { say("No camera here. It will draw a sitter."); return; }
+      navigator.mediaDevices.getUserMedia({video: {facingMode: "user"}, audio: false}).then(function (s) {
+        video = document.createElement("video"); video.muted = true; video.playsInline = true; video.srcObject = s; video.play(); cam.textContent = "Turn camera off"; say("Camera on. Pictures stay on this device.");
+      }).catch(function () { say("No camera. It will draw a sitter."); });
+    });
+    paint(0);
+  })();
+
+  /* quiz */
+  var qd = readJSON("quiz-data"), qz = $("quiz");
+  if (qd && qz) {
+    var score = 0, done = 0;
+    qd.forEach(function (q, i) {
+      var d = document.createElement("div"); d.className = "q";
+      d.innerHTML = "<p><b>" + (i + 1) + ".</b> " + q.q.replace(/</g, "&lt;") + "</p>";
+      q.options.forEach(function (o, j) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = o;
+        b.addEventListener("click", function () {
+          if (d.dataset.done) return; d.dataset.done = 1; done++;
+          if (j === q.answer) { score++; b.classList.add("right"); } else { b.classList.add("wrong"); d.querySelectorAll("button")[q.answer].classList.add("right"); }
+          var w = document.createElement("p"); w.className = "why";
+          w.innerHTML = q.why.replace(/</g, "&lt;") + (q.section ? ' <a href="/' + q.section + '/">Read more</a>' : "") + (done === qd.length ? " <b>Score: " + score + " of " + qd.length + ".</b>" : "");
+          d.appendChild(w);
+        });
+        d.appendChild(b);
+      });
+      qz.appendChild(d);
+    });
+  }
+
+  /* search: built for people who can't name the thing. Loads its text on first use. */
+  (function () {
+    var q = $("fq"), out = $("fo"), wall = $("fn"), say = $("fs"), rnd = $("fr"), data = null, wait = null;
+    if (!q) return;
+    var STOP = {}; "a an the of in on at to is it its was were are be do does did and or that this there thing things what why how when who where which my i you they he she so with for from photo photos booth booths photobooth picture pictures machine some something one have has had like about because can".split(" ").forEach(function (w) { STOP[w] = 1; });
+    function stem(w) { return w.replace(/'s$/, "").replace(/(ing|ed|es|s)$/, function (m) { return w.length - m.length > 2 ? "" : m; }); }
+    function words(s) { return norm(s).replace(/[^a-z0-9']+/g, " ").trim().split(" ").filter(Boolean); }
+    function load() {
+      if (!wait) wait = fetch("/finds.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) {
+        d.forEach(function (x) { x.h = words(x.heading).map(stem); x.a = words(x.also).map(stem); x.t = words(x.text).map(stem); }); data = d; return d;
+      }).catch(function (e) { wait = null; throw e; });
+      return wait;
+    }
+    function hit(list, w) { var n = 0; for (var i = 0; i < list.length; i++) if (list[i] === w || (w.length > 3 && list[i].indexOf(w) === 0)) n++; return n; }
+    function find(text) {
+      var raw = words(text), ws = raw.filter(function (w) { return !STOP[w]; }); if (!ws.length) ws = raw; ws = ws.map(stem);
+      if (!ws.length) return [];
+      var df = ws.map(function (w) { return data.filter(function (x) { return hit(x.h, w) || hit(x.a, w) || hit(x.t, w); }).length; });
+      return data.map(function (x) {
+        var s = 0, got = 0;
+        ws.forEach(function (w, i) { var v = 9 * Math.min(1, hit(x.h, w)) + 8 * Math.min(1, hit(x.a, w)) + Math.min(3, hit(x.t, w)); if (v) { got++; s += v * Math.log(1 + data.length / df[i]); } });
+        return { x: x, s: s * Math.pow(got / ws.length, 1.5), ws: ws };
+      }).filter(function (r) { return r.s > 0; }).sort(function (a, b) { return b.s - a.s; }).filter(function (r, i, l) { return i < 2 || r.s > l[0].s * 0.3; }).slice(0, 6);
+    }
+    window.photoboothFind = function (t) { return load().then(function () { return find(t).map(function (r) { return { heading: r.x.heading, url: r.x.url }; }); }); };
+    function snip(r) {
+      var ss = r.x.text.match(/[^.?!]+[.?!]*/g) || [r.x.text], best = 0, top = -1;
+      ss.forEach(function (t, i) { var ts = words(t).map(stem), n = r.ws.filter(function (w) { return hit(ts, w); }).length; if (n > top) { top = n; best = i; } });
+      var t = ss.slice(best, best + 2).join("").trim(); return t.length > 190 ? t.slice(0, 187).replace(/\s\S*$/, "") + "..." : t;
+    }
+    function put(el, text, ws) { text.split(/(\s+)/).forEach(function (p) { var w = words(p).map(stem)[0]; if (w && ws.some(function (k) { return hit([w], k); })) { var m = document.createElement("mark"); m.textContent = p; el.appendChild(m); } else el.appendChild(document.createTextNode(p)); }); }
+    function show() {
+      var t = q.value.trim();
+      if (!t) { out.hidden = true; wall.hidden = false; say.textContent = ""; return; }
+      load().then(function () {
+        if (q.value.trim() !== t) return;
+        var rs = find(t); out.textContent = "";
+        rs.forEach(function (r) { var li = document.createElement("li"), a = document.createElement("a"), b = document.createElement("b"), s = document.createElement("span"); a.href = r.x.url; b.textContent = r.x.heading; put(s, snip(r), r.ws); a.appendChild(b); a.appendChild(s); li.appendChild(a); out.appendChild(li); });
+        if (!rs.length) { var li = document.createElement("li"); li.textContent = "Nothing matches that. Try one plain word for what you saw or heard."; li.style.padding = "1rem 0"; out.appendChild(li); }
+        var l2 = document.createElement("li"), a2 = document.createElement("a"); a2.href = "https://deepdive.cold.fyi/#q-" + encodeURIComponent(t); a2.textContent = "Search every guide"; l2.appendChild(a2); out.appendChild(l2);
+        out.hidden = false; wall.hidden = rs.length > 0; say.textContent = rs.length + " results";
+      }).catch(function () { out.textContent = ""; var li = document.createElement("li"); li.textContent = "Search didn't load. Check your connection and type again."; li.style.padding = "1rem 0"; out.appendChild(li); out.hidden = false; });
+    }
+    q.addEventListener("input", show); q.addEventListener("focus", function () { load().catch(function () {}); });
+    q.addEventListener("keydown", function (e) { if (e.key === "Enter") { var a = out.querySelector("a"); if (a && !out.hidden) location.href = a.href; } });
+    rnd.addEventListener("click", function () { load().then(function (d) { location.href = d[Math.floor(Math.random() * d.length)].url; }).catch(function () { location.href = "/odd/"; }); });
+    function jump() { if (location.hash === "#find") setTimeout(function () { q.focus(); }, 60); } jump(); window.addEventListener("hashchange", jump);
+    if (q.value) show();
+  })();
+})();
+</script></body></html>

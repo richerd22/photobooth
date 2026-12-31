@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Enjalbert's machine",
+  "year": "1889",
+  "kind": "Time",
+  "figure": "5 minutes",
+  "detail": "For one framed tintype.",
+  "source_url": "https://panmodern.com/photobooth.htm"
+ },
+ {
+  "name": "The Bosco",
+  "year": "1890",
+  "kind": "Time",
+  "figure": "3 minutes",
+  "detail": "",
+  "source_url": "https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/"
+ },
+ {
+  "name": "The Photomaton",
+  "year": "1925",
+  "kind": "Time",
+  "figure": "8 minutes",
+  "detail": "For eight pictures.",
+  "source_url": "https://atlasobscura.com/articles/analog-photo-booth-disappearing-maintenance-film"
+ },
+ {
+  "name": "Price of a Photomaton strip",
+  "year": "1925",
+  "kind": "Money",
+  "figure": "25 cents",
+  "detail": "",
+  "source_url": "https://atlasobscura.com/articles/analog-photo-booth-disappearing-maintenance-film"
+ },
+ {
+  "name": "Raised to build the first Photomaton",
+  "year": "1925",
+  "kind": "Money",
+  "figure": "$11,000",
+  "detail": "",
+  "source_url": "https://tedium.co/2017/06/01/photo-processing-history-mainstream-phenomenon/"
+ },
+ {
+  "name": "Customers in six months",
+  "year": "1925-26",
+  "kind": "People",
+  "figure": "280,000",
+  "detail": "As Time reported in 1927.",
+  "source_url": "https://en.wikipedia.org/wiki/Anatol_Josepho"
+ },
+ {
+  "name": "What Josepho was paid",
+  "year": "1927",
+  "kind": "Money",
+  "figure": "$1 million",
+  "detail": "Plus royalties.",
+  "source_url": "https://en.wikipedia.org/wiki/Photo_booth"
+ },
+ {
+  "name": "Clarence Hatry's sentence",
+  "year": "1930",
+  "kind": "People",
+  "figure": "14 years",
+  "detail": "After his group, which included Photomaton, collapsed in 1929.",
+  "source_url": "https://en.wikipedia.org/wiki/Clarence_Hatry"
+ },
+ {
+  "name": "Price of a Print Club machine",
+  "year": "1996",
+  "kind": "Money",
+  "figure": "1.225 million yen",
+  "detail": "",
+  "source_url": "https://photoguide.jp/txt/Print_Club"
+ },
+ {
+  "name": "Purikura machines in Japan",
+  "year": "1997",
+  "kind": "Machines",
+  "figure": "45,000",
+  "detail": "By that October. The peak was about 50,000.",
+  "source_url": "https://www.taylorfrancis.com/books/9780203884317/chapters/10.4324/9780203884317-9"
+ },
+ {
+  "name": "The purikura business",
+  "year": "1997",
+  "kind": "Money",
+  "figure": "More than $950 million a year",
+  "detail": "",
+  "source_url": "https://www.malaymail.com/news/life/2020/07/30/surviving-selfies-japans-purikura-photo-booths-cling-on/1889639"
+ },
+ {
+  "name": "Works in the Lausanne exhibition",
+  "year": "2012",
+  "kind": "People",
+  "figure": "More than 600",
+  "detail": "By about 60 artists.",
+  "source_url": "https://www.bruzz.be/en/culture/art-books/pictures-made-machine-2012-06-21"
+ },
+ {
+  "name": "Purikura machines in Japan",
+  "year": "2020",
+  "kind": "Machines",
+  "figure": "About 10,000",
+  "detail": "",
+  "source_url": "https://taipeitimes.com/News/biz/archives/2020/08/02/2003740964"
+ },
+ {
+  "name": "Life Four Cuts shops in Korea",
+  "year": "2022",
+  "kind": "Machines",
+  "figure": "Almost 400",
+  "detail": "Five years after a single booth.",
+  "source_url": "https://en.koreadaily.com/?p=17565"
+ },
+ {
+  "name": "Korean photo booth chain sales",
+  "year": "2022",
+  "kind": "Money",
+  "figure": "Up 271 percent",
+  "detail": "On the year before.",
+  "source_url": "https://asianews.network/instant-photos-make-comeback-in-south-korea"
+ },
+ {
+  "name": "Working analog booths left",
+  "year": "2026",
+  "kind": "Machines",
+  "figure": "200 to 300",
+  "detail": "Estimates vary.",
+  "source_url": "https://www.autophoto.org/about"
+ },
+ {
+  "name": "Years since the last chemical booth was built",
+  "year": "2026",
+  "kind": "Machines",
+  "figure": "More than 30",
+  "detail": "",
+  "source_url": "https://junkjournalclub.substack.com/p/we-gotta-save-the-analog-photobooth"
+ },
+ {
+  "name": "A strip from an analog booth",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "About $5",
+  "detail": "In the United States.",
+  "source_url": "https://atlasobscura.com/articles/analog-photo-booth-disappearing-maintenance-film"
+ },
+ {
+  "name": "ME Group photo booths in Britain",
+  "year": "2026",
+  "kind": "Machines",
+  "figure": "More than 3,500",
+  "detail": "",
+  "source_url": "https://open.endole.co.uk/insight/brand/247700-photo-me-by-me"
+ },
+ {
+  "name": "US photo booth rental business",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "About $101 million a year",
+  "detail": "Around 3,300 companies.",
+  "source_url": "https://www.ibisworld.com/united-states/industry/photo-booth-rental/6370"
+ },
+ {
+  "name": "Wedding booth hire in Britain",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "350 to 650 pounds",
+  "detail": "For three or four hours.",
+  "source_url": "https://bridebook.com/uk/article/wedding-photo-booth-hire"
+ },
+ {
+  "name": "A chemical booth today",
+  "year": "",
+  "kind": "Time",
+  "figure": "3 to 4 minutes",
+  "detail": "One fairground operator's signs say six and a half.",
+  "source_url": "https://www.startribune.com/minnesota-state-fair-old-school-photo-booth/601463289"
+ },
+ {
+  "name": "Tanks in a chemical booth",
+  "year": "",
+  "kind": "Machines",
+  "figure": "14",
+  "detail": "By one technician's count.",
+  "source_url": "https://www.adorama.com/alc/analog-photobooths-vintage-memory-makers"
+ },
+ {
+  "name": "Weight of an American chemical booth",
+  "year": "",
+  "kind": "Machines",
+  "figure": "About 850 pounds",
+  "detail": "",
+  "source_url": "https://www.startribune.com/minnesota-state-fair-old-school-photo-booth/601463289"
+ },
+ {
+  "name": "People who can run one",
+  "year": "",
+  "kind": "People",
+  "figure": "About 60",
+  "detail": "One operator's estimate.",
+  "source_url": "https://www.capturemag.com.au/news/the-time-machines-inside-melbourne-s-last-analogue-photo-booths"
+ },
+ {
+  "name": "Monthly visitors to Life Four Cuts in Korea",
+  "year": "",
+  "kind": "People",
+  "figure": "2.3 million",
+  "detail": "By the company's count.",
+  "source_url": "https://www.sbs.com.au/language/korean/en/article/making-memories-retro-trend-from-korea-a-hit-among-australias-digital-savvy-youth/t7wm2kf6k"
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Apparatus for automatic photography",
+  "year": "1889",
+  "kind": "Tintype",
+  "maker": "Ernest Enjalbert",
+  "detail": "Shown at the Paris World's Fair. A framed portrait on metal in five minutes.",
+  "source_url": "https://panmodern.com/photobooth.htm"
+ },
+ {
+  "name": "Bosco",
+  "year": "1890",
+  "kind": "Tintype",
+  "maker": "Conrad Bernitt",
+  "detail": "The first to earn its keep. Three minutes a picture, developed in a tin dish.",
+  "source_url": "https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/"
+ },
+ {
+  "name": "Sasse's machine",
+  "year": "1896",
+  "kind": "Chemical",
+  "maker": "Carl Sasse",
+  "detail": "The first with a negative and a positive.",
+  "source_url": "https://en.wikipedia.org/wiki/Photo_booth"
+ },
+ {
+  "name": "Photomaton",
+  "year": "1925",
+  "kind": "Chemical",
+  "maker": "Anatol Josepho",
+  "detail": "Eight pictures for a quarter in eight minutes. The first that needed nobody.",
+  "source_url": "https://atlasobscura.com/articles/analog-photo-booth-disappearing-maintenance-film"
+ },
+ {
+  "name": "Photomatic",
+  "year": "1934",
+  "kind": "Chemical",
+  "maker": "International Mutoscope",
+  "detail": "Art Deco. At first one picture in a metal frame, later four on a strip.",
+  "source_url": "https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/"
+ },
+ {
+  "name": "Auto-Photo Model 9",
+  "year": "1940s",
+  "kind": "Chemical",
+  "maker": "Auto-Photo",
+  "detail": "A curved cabinet with floodlights. The American standard until the mid-1950s.",
+  "source_url": "https://raccoon-herring-tcj3.squarespace.com/analog-photo-booth"
+ },
+ {
+  "name": "Auto-Photo Model 11",
+  "year": "1955",
+  "kind": "Chemical",
+  "maker": "Auto-Photo",
+  "detail": "The one in the bus station. Also sold without a curtain for mug shots.",
+  "source_url": "https://raccoon-herring-tcj3.squarespace.com/analog-photo-booth"
+ },
+ {
+  "name": "Photo-Me",
+  "year": "1962",
+  "kind": "Chemical",
+  "maker": "Photo-Me International",
+  "detail": "The British maker, and for decades the operator of most booths in Europe.",
+  "source_url": "https://open.endole.co.uk/insight/brand/247700-photo-me-by-me"
+ },
+ {
+  "name": "Auto-Photo Model 14",
+  "year": "1968",
+  "kind": "Chemical",
+  "maker": "Auto-Photo",
+  "detail": "Patterned backdrops. The model one restorer found in a thrift store.",
+  "source_url": "https://lenscratch.com/?p=200936"
+ },
+ {
+  "name": "Digital booth",
+  "year": "1990s",
+  "kind": "Digital",
+  "maker": "Various",
+  "detail": "A camera and a dye printer in the old cabinet. No tanks.",
+  "source_url": "https://www.nbcnews.com/news/us-news/photo-booth-turning-100-meet-people-keeping-alive-rcna184424"
+ },
+ {
+  "name": "Print Club",
+  "year": "1995",
+  "kind": "Sticker",
+  "maker": "Atlus and Sega",
+  "detail": "The first purikura. Your face on a sheet of stickers.",
+  "source_url": "https://taipeitimes.com/News/biz/archives/2020/08/02/2003740964"
+ },
+ {
+  "name": "Open-air booth",
+  "year": "2000s",
+  "kind": "Digital",
+  "maker": "Various",
+  "detail": "A camera, a light and a backdrop. The wedding standard.",
+  "source_url": "https://www.ibisworld.com/united-states/industry/photo-booth-rental/6370"
+ },
+ {
+  "name": "Mirror booth",
+  "year": "2010s",
+  "kind": "Digital",
+  "maker": "Various",
+  "detail": "The camera is behind a full-length mirror.",
+  "source_url": "https://www.ibisworld.com/united-states/industry/photo-booth-rental/6370"
+ },
+ {
+  "name": "360 booth",
+  "year": "2010s",
+  "kind": "Digital",
+  "maker": "Various",
+  "detail": "A camera on an arm circles you and makes a slow-motion video.",
+  "source_url": "https://www.easyweddings.com.au/articles/photo-booth/"
+ },
+ {
+  "name": "Rebuilt analog booth",
+  "year": "2011",
+  "kind": "Chemical",
+  "maker": "Fotoautomat",
+  "detail": "A French workshop's first booth reconstructed from scratch.",
+  "source_url": "https://en.wikipedia.org/wiki/Fotoautomat"
+ },
+ {
+  "name": "Life Four Cuts",
+  "year": "2017",
+  "kind": "Digital",
+  "maker": "LK Ventures",
+  "detail": "Started as one unstaffed booth in Daegu. Now a shop format.",
+  "source_url": "https://en.koreadaily.com/?p=17565"
+ }
+]

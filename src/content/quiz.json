@@ -1,0 +1,110 @@
+[
+ {
+  "q": "How many pictures did the first Photomaton give you?",
+  "options": [
+   "Four",
+   "Six",
+   "Eight",
+   "One"
+  ],
+  "answer": 2,
+  "why": "Eight for a quarter, in eight minutes.",
+  "section": "photomaton"
+ },
+ {
+  "q": "What is inside a chemical photo booth instead of film?",
+  "options": [
+   "A digital sensor",
+   "Direct positive paper",
+   "Glass plates",
+   "Polaroid packs"
+  ],
+  "answer": 1,
+  "why": "The paper in the camera becomes the picture.",
+  "section": "inside"
+ },
+ {
+  "q": "What does the bleach do in a photo booth?",
+  "options": [
+   "Whitens the paper",
+   "Removes the negative image",
+   "Dries the strip",
+   "Fixes the color"
+  ],
+  "answer": 1,
+  "why": "What's left behind develops into a positive.",
+  "section": "inside"
+ },
+ {
+  "q": "Roughly how many working analog booths are left in the world?",
+  "options": [
+   "20",
+   "200 to 300",
+   "5,000",
+   "40,000"
+  ],
+  "answer": 1,
+  "why": "Estimates vary, all of them small.",
+  "section": "saving"
+ },
+ {
+  "q": "What does purikura stand for?",
+  "options": [
+   "Pretty culture",
+   "Print Club",
+   "Picture crowd",
+   "Pure camera"
+  ],
+  "answer": 1,
+  "why": "The name of the 1995 machine from Atlus and Sega.",
+  "section": "purikura"
+ },
+ {
+  "q": "Who spent an hour feeding coins into a booth for Ethel Scull's portrait?",
+  "options": [
+   "Man Ray",
+   "Richard Avedon",
+   "Andy Warhol",
+   "Cindy Sherman"
+  ],
+  "answer": 2,
+  "why": "In Times Square, in 1963.",
+  "section": "art"
+ },
+ {
+  "q": "Where did Life Four Cuts start?",
+  "options": [
+   "Tokyo",
+   "Los Angeles",
+   "Daegu",
+   "Berlin"
+  ],
+  "answer": 2,
+  "why": "One unstaffed booth, in 2017.",
+  "section": "digital"
+ },
+ {
+  "q": "Why does a chemical strip come out damp?",
+  "options": [
+   "Its last bath is water",
+   "It's laminated",
+   "Condensation",
+   "Ink"
+  ],
+  "answer": 0,
+  "why": "It gets rinsed and only partly dried.",
+  "section": "inside"
+ },
+ {
+  "q": "Which early machine was named after a magician?",
+  "options": [
+   "Photomaton",
+   "Bosco",
+   "Photomatic",
+   "Auto-Photo"
+  ],
+  "answer": 1,
+  "why": "Hamburg, 1890.",
+  "section": "before"
+ }
+]
