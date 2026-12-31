@@ -38,7 +38,8 @@
   "digital": "Wedding photo booths, 360 booths and Korea's four-cut shops",
   "saving": "How many analog photo booths are left, and who's saving them",
   "keeping": "How long photo booth strips last, and how to store them",
-  "odd": "Amelie's photo booth story, mug shots and other oddities"
+  "odd": "Amelie's photo booth story, mug shots and other oddities",
+  "curtain": "Behind the photo booth curtain: privacy and who needed it"
  },
  "noticed": [
   [
@@ -112,6 +113,14 @@
   [
    "Where's the nearest real one?",
    "/saving/#where-can-you-find-one"
+  ],
+  [
+   "Two people who weren't supposed to be",
+   "/curtain/#why-were-photo-booths-important-to-gay-couples"
+  ],
+  [
+   "Is this old picture from a booth?",
+   "/curtain/#how-can-you-tell-an-old-picture-came-from-a-photo-booth"
   ]
  ],
  "aliases": {
@@ -131,6 +140,9 @@
   "who-invented-the-photo-booth": "inventor first photomaton josepho history",
   "is-the-photo-booth-story-in-am-lie-true": "amelie torn photos album nino folco movie",
   "why-is-there-a-photo-booth-at-every-wedding": "rental hire party event cost",
-  "has-a-photo-booth-ever-caught-a-criminal": "mugshot mugshots mug shot police prison crime"
+  "has-a-photo-booth-ever-caught-a-criminal": "mugshot mugshots mug shot police prison crime",
+  "did-photo-booths-always-have-a-curtain": "curtain first privacy 1925",
+  "why-were-photo-booths-important-to-gay-couples": "gay lgbt queer kiss couples 1950s",
+  "how-can-you-tell-an-old-picture-came-from-a-photo-booth": "identify family photo genealogy old"
  }
 }

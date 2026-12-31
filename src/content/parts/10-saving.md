@@ -35,7 +35,7 @@ In August 2025 the people who do this held an International Photobooth Conventio
 
 ### What does it cost to use an analog photo booth?
 
-About $5 a strip in the United States, sometimes more with a card.[^pho-atlas][^pho-nwex]
+About $5 a strip in the United States, sometimes more with a card.[^pho-atlas][^pho-nwex] A Chicago studio with a room of old machines starts at $7. Its oldest working one is a Model 9 built in 1946.[^pho-wttw]
 
 ### Where can you find one?
 

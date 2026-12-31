@@ -167,6 +167,8 @@ p.short{border:0;background:var(--paper);box-shadow:0 0 0 1px var(--line),8px 8p
 .mast,.tracks,.mod,.foot{--beam:#ffd23f;--beam-ink:#16211f;--link:#ffe07a;--red:#ff7a66}
 .mod{--paper:#17403e}.tools input{background:#0a2625}#quiz button{background:#17403e}#quiz button.right{border-color:#7fe0a4;background:#0d3f2a}#quiz button.wrong{background:#4a120f;border-color:#ff7a63}
 .foot{border-top:5px solid #e6402f}
+/* labelled drawings inside chapters */
+.fig{margin:28px 0;max-width:680px}.fig svg{display:block;width:100%;height:auto}.fig text{font:600 15px var(--f-body);fill:currentColor}.fig figcaption{margin-top:8px;font-size:.92rem;color:var(--muted)}
 
 /* find: a box office window and a wall of stubs */
 .mast-r{display:flex;align-items:center;gap:1rem}.find-l{font:600 .68rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:.6rem 0}

@@ -46,7 +46,7 @@
   "title": "Inside the box",
   "short": "A chemical photo booth has no film and makes no negative. The lens puts your face straight onto a strip of photographic paper, and a mechanical arm carries that strip through a row of small tanks that develop it, dissolve the negative image and bring up a positive. Then it drops out of a slot, wet.",
   "url": "https://photobooth.cold.fyi/inside/",
-  "words": 599,
+  "words": 628,
   "sources": [
    10,
    21,
@@ -108,6 +108,26 @@
  },
  {
   "n": 6,
+  "slug": "curtain",
+  "title": "Behind the curtain",
+  "short": "The first photo booths had no curtain. Once they got one, a booth became something new: a small private room, in public, with a camera and no photographer. For people who couldn't be photographed together anywhere else, that mattered more than the picture quality.",
+  "url": "https://photobooth.cold.fyi/curtain/",
+  "words": 391,
+  "sources": [
+   5,
+   13,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56
+  ]
+ },
+ {
+  "n": 7,
   "slug": "art",
   "title": "The booth as a studio",
   "short": "Artists got into the photo booth almost as soon as it reached Paris. The Surrealists liked that nobody was behind the camera. Andy Warhol liked that it made the same picture again and again. Since then it has had museum shows of its own.",
@@ -119,13 +139,13 @@
    13,
    16,
    39,
-   49,
-   50,
-   51
+   57,
+   58,
+   59
   ]
  },
  {
-  "n": 7,
+  "n": 8,
   "slug": "purikura",
   "title": "Purikura",
   "short": "In 1995 a Japanese game company put a photo booth in arcades that printed your picture as a sheet of stickers. Within two years there were about 45,000 of them. It's the one branch of the photo booth that never went away, and most of what a phone camera does to a face was tried there first.",
@@ -134,20 +154,20 @@
   "sources": [
    3,
    5,
-   52,
-   53,
-   54,
-   55,
-   56,
-   57,
-   58,
-   59,
    60,
-   61
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69
   ]
  },
  {
-  "n": 8,
+  "n": 9,
   "slug": "digital",
   "title": "Weddings, malls and four cuts",
   "short": "The chemical booth nearly vanished around 2000. The photo booth didn't. It turned into a camera and a printer on a stand at weddings, then into whole shops in Seoul where the booth is the entire business.",
@@ -156,29 +176,29 @@
   "sources": [
    5,
    48,
-   62,
-   63,
-   64,
-   65,
-   66,
-   67,
-   68,
-   69,
    70,
    71,
    72,
    73,
    74,
-   75
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83
   ]
  },
  {
-  "n": 9,
+  "n": 10,
   "slug": "saving",
   "title": "The people saving the old ones",
   "short": "There are a few hundred working chemical photo booths left on earth. The paper they need was made in one factory in Russia. A small, stubborn group of technicians, most of whom taught themselves, are the only reason any still run.",
   "url": "https://photobooth.cold.fyi/saving/",
-  "words": 465,
+  "words": 489,
   "sources": [
    5,
    10,
@@ -187,17 +207,18 @@
    37,
    38,
    48,
-   76,
-   77,
-   78,
-   79,
-   80,
-   81,
-   82
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91
   ]
  },
  {
-  "n": 10,
+  "n": 11,
   "slug": "keeping",
   "title": "Keeping a strip",
   "short": "A black-and-white chemical strip is a real silver photograph and can outlast you. A color strip from a digital booth is dye on paper and is more delicate. Either way: let it dry, keep it out of the sun, don't laminate it, and scan it.",
@@ -208,32 +229,33 @@
    25,
    30,
    34,
-   83,
-   84,
-   85,
-   86,
-   87,
-   88
+   92,
+   93,
+   94,
+   95,
+   96,
+   97
   ]
  },
  {
-  "n": 11,
+  "n": 12,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "A French novelist spent a year collecting torn-up booth photos of one stranger, and it became a film. The inventor of the four-pose strip is also credited with the claw machine. And a state fair booth lies about how slow it is.",
   "url": "https://photobooth.cold.fyi/odd/",
-  "words": 425,
+  "words": 449,
   "sources": [
    9,
    12,
    15,
+   18,
    22,
-   49,
-   82,
-   89,
-   90,
+   55,
+   57,
    91,
-   92
+   98,
+   99,
+   100
   ]
  }
 ]
