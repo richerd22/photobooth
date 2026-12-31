@@ -154,5 +154,29 @@
   "answer": 2,
   "why": "Cast frame, steel tanks.",
   "section": "buy"
+ },
+ {
+  "q": "What was found on a photo booth company's website in 2025?",
+  "options": [
+   "A virus",
+   "Customers' pictures, open to anyone",
+   "Nothing",
+   "A map"
+  ],
+  "answer": 1,
+  "why": "A researcher had warned the company.",
+  "section": "naked"
+ },
+ {
+  "q": "How do most people learn to fix a chemical booth?",
+  "options": [
+   "At college",
+   "From somebody who already does",
+   "From a video",
+   "They're born knowing"
+  ],
+  "answer": 1,
+  "why": "There isn't a school for it.",
+  "section": "tech"
  }
 ]

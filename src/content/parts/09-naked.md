@@ -18,4 +18,12 @@ That's the same privacy that [couples who couldn't be seen together](/curtain/) 
 
 Less than it used to be, if it's digital. A chemical booth keeps nothing: the strip is the only record there is. A digital one has a computer in it, and many send your pictures to a phone or an email address, which means they're stored somewhere, at least for a while.
 
+### Have photo booth pictures ever leaked?
+
+Yes. In December 2025 *TechCrunch* reported that a photo booth company called Hama Film had left customers' pictures and videos open on its website. Anybody who knew where to look could download them without logging in.[^pho-techcrunch][^pho-malware]
+
+A security researcher had found the hole in October, told the company, and heard nothing. At one point there were more than 1,000 pictures from its booths in Melbourne alone. The company later cut the time it kept files from weeks to a day. That reduced how many were exposed, and as reported at the time it didn't close the hole.[^pho-scworld][^pho-gulf]
+
+### What should you check before you pose?
+
 Look for a privacy notice on the machine or the website before you do anything you wouldn't want kept. This is general information, and the rules depend on where you are.

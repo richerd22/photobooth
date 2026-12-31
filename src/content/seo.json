@@ -44,7 +44,9 @@
   "naked": "Why Woolworth's took the curtains off its photo booths",
   "screen": "Movies with photo booths: Superman, Wenders and Amélie",
   "app": "Apple's Photo Booth app: when it came out, and why it's mirrored",
-  "buy": "Vintage photo booth price: what one costs to buy and run"
+  "buy": "Vintage photo booth price: what one costs to buy and run",
+  "tech": "Photo booth technician: what they do and how to become one",
+  "line": "Photo booth museum in New York, and why analog booths are back"
  },
  "noticed": [
   [
@@ -146,6 +148,18 @@
   [
    "The laptop flashed white",
    "/app/#when-did-apple-s-photo-booth-come-out"
+  ],
+  [
+   "There's a line around the block for a photo booth",
+   "/line/#why-are-photo-booths-popular-again"
+  ],
+  [
+   "Where do my digital booth photos go?",
+   "/naked/#have-photo-booth-pictures-ever-leaked"
+  ],
+  [
+   "A guy was up to his elbows in the back of it",
+   "/tech/#what-does-a-photo-booth-technician-do"
   ]
  ],
  "aliases": {
@@ -174,6 +188,10 @@
   "which-movies-have-photo-booths-in-them": "film movie scenes list",
   "is-a-photo-booth-private-now": "privacy data stored email",
   "why-were-photo-booths-so-popular-in-world-war-ii": "ww2 soldiers war",
-  "can-you-move-one": "weight weigh heavy pounds"
+  "can-you-move-one": "weight weigh heavy pounds",
+  "have-photo-booth-pictures-ever-leaked": "privacy hack data breach hama film",
+  "is-there-a-photo-booth-museum": "museum new york autophoto",
+  "what-does-a-photo-booth-technician-do": "repair fix job tech",
+  "why-are-photo-booths-popular-again": "gen z trend comeback revival"
  }
 }

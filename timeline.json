@@ -201,5 +201,19 @@
   "detail": "The International Photobooth Convention meets in New York.",
   "era": "Revival",
   "source_url": "https://lenscratch.com/?p=200936"
+ },
+ {
+  "date": "2025-10-11",
+  "label": "A museum opens",
+  "detail": "Autophoto opens in Manhattan, and the line goes around the block.",
+  "era": "Digital",
+  "source_url": "https://gothamist.com/arts-entertainment/your-phone-could-never-a-new-nyc-museum-honors-the-photo-booth"
+ },
+ {
+  "date": "2025-12-12",
+  "label": "A leak",
+  "detail": "A booth company's customer pictures are found open on the web.",
+  "era": "Digital",
+  "source_url": "https://techcrunch.com/?p=3075409"
  }
 ]
