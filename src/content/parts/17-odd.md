@@ -12,7 +12,7 @@ In the film the stranger turns out to be the repairman, testing his machines.
 
 ### Which films have photo booths in them?
 
-A great many. Photobooth.net keeps an index of them, and calls *Amélie* perhaps the only feature in which the booth drives the plot.[^pho-pbnet] The strip scene in *Buffalo '66* is the other one people bring up.[^pho-euronews] Fred Astaire got there first: he has his picture taken in one during a dance number in *The Band Wagon*, in 1953.[^pho-lva]
+A great many. Photobooth.net keeps an index of them, and calls *Amélie* perhaps the only feature in which the booth drives the plot.[^pho-pbnet] The strip scene in *Buffalo '66* is the other one people bring up.[^pho-euronews] There's a longer list in [Ready for its close-up](/screen/).[^pho-lva]
 
 ### Did the man behind the four-pose strip invent the claw machine?
 

@@ -106,5 +106,53 @@
   "answer": 1,
   "why": "Hamburg, 1890.",
   "section": "before"
+ },
+ {
+  "q": "When were photo booths most popular in the US?",
+  "options": [
+   "The 1890s",
+   "World War II",
+   "The 1970s",
+   "The 1990s"
+  ],
+  "answer": 1,
+  "why": "More than 30,000 booths.",
+  "section": "war"
+ },
+ {
+  "q": "Why did Woolworth's take curtains off?",
+  "options": [
+   "Fire rules",
+   "People were undressing",
+   "Theft",
+   "Fashion"
+  ],
+  "answer": 1,
+  "why": "In the mid-1950s.",
+  "section": "naked"
+ },
+ {
+  "q": "What did Apple's app use as a flash?",
+  "options": [
+   "A bulb",
+   "The screen",
+   "The keyboard",
+   "The sun"
+  ],
+  "answer": 1,
+  "why": "It went white for a moment.",
+  "section": "app"
+ },
+ {
+  "q": "How much does an old booth weigh?",
+  "options": [
+   "90 pounds",
+   "200 pounds",
+   "Up to 950 pounds",
+   "Two tons"
+  ],
+  "answer": 2,
+  "why": "Cast frame, steel tanks.",
+  "section": "buy"
  }
 ]

@@ -70,11 +70,25 @@
   "source_url": "https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/"
  },
  {
+  "date": "1942",
+  "label": "The war",
+  "detail": "Soldiers and the people they leave trade strips.",
+  "era": "Strip",
+  "source_url": "http://www.photobooth.net/in_print/newspapers.php?newspaperID=22"
+ },
+ {
   "date": "1955",
   "label": "Model 11",
   "detail": "Auto-Photo's best-known booth.",
   "era": "Chemical",
   "source_url": "https://raccoon-herring-tcj3.squarespace.com/analog-photo-booth"
+ },
+ {
+  "date": "1955",
+  "label": "Curtains down",
+  "detail": "Woolworth's removes them from some booths.",
+  "era": "Strip",
+  "source_url": "https://www.inquirer.com/philly/living/20110413_The_old_photo_booth_snaps_with_new_popularity.html"
  },
  {
   "date": "1962",
@@ -96,6 +110,20 @@
   "detail": "Franco Vaccari turns visitors' strips into the artwork.",
   "era": "Chemical",
   "source_url": "https://artblart.com/2012/05/18/"
+ },
+ {
+  "date": "1982",
+  "label": "The repairman",
+  "detail": "A film about torn-up booth pictures is shown in Paris.",
+  "era": "Art",
+  "source_url": "https://www.photobooth.net/archive/category/movies/page/6"
+ },
+ {
+  "date": "1983",
+  "label": "Superman",
+  "detail": "Changes in a booth, and has to deal with the evidence.",
+  "era": "Art",
+  "source_url": "https://www.photobooth.net/movies_tv/index.php?movieID=30"
  },
  {
   "date": "1995-07",
@@ -131,6 +159,13 @@
   "detail": "Britain requires a neutral expression in passport photos.",
   "era": "Digital",
   "source_url": "https://www.atlasobscura.com/articles/passport-photos-history-development-regulation-mugshots"
+ },
+ {
+  "date": "2005-10-12",
+  "label": "Photo Booth",
+  "detail": "Apple puts one in a computer.",
+  "era": "Digital",
+  "source_url": "https://phys.org/news/2005-10-apple-imac-g5.pdf"
  },
  {
   "date": "2007",

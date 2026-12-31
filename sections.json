@@ -87,6 +87,19 @@
  },
  {
   "n": 5,
+  "slug": "war",
+  "title": "In case he didn't come back",
+  "short": "The photo booth's biggest years were the war years. Soldiers had their picture taken to leave behind, and the people they left had theirs taken to send. Within 20 years of the first booth there were more than 30,000 in the United States.",
+  "url": "https://photobooth.cold.fyi/war/",
+  "words": 277,
+  "sources": [
+   40,
+   41,
+   42
+  ]
+ },
+ {
+  "n": 6,
   "slug": "passport",
   "title": "The ID photo",
   "short": "The booth people remember is the one they went into for fun. The booth that paid the bills made passport pictures. It still does, and the rules it has to meet are now written for face-recognition software.",
@@ -95,19 +108,19 @@
   "sources": [
    3,
    12,
-   40,
-   41,
-   42,
    43,
    44,
    45,
    46,
    47,
-   48
+   48,
+   49,
+   50,
+   51
   ]
  },
  {
-  "n": 6,
+  "n": 7,
   "slug": "curtain",
   "title": "Behind the curtain",
   "short": "The first photo booths had no curtain. Once they got one, a booth became something new: a small private room, in public, with a camera and no photographer. For people who couldn't be photographed together anywhere else, that mattered more than the picture quality.",
@@ -116,18 +129,31 @@
   "sources": [
    5,
    13,
-   49,
-   50,
-   51,
    52,
    53,
    54,
    55,
-   56
+   56,
+   57,
+   58,
+   59
   ]
  },
  {
-  "n": 7,
+  "n": 8,
+  "slug": "naked",
+  "title": "When the curtain came off",
+  "short": "Give people a private room with a camera in the middle of a department store, and some of them will take their clothes off. By the 1950s Woolworth's had started taking down the curtains.",
+  "url": "https://photobooth.cold.fyi/naked/",
+  "words": 272,
+  "sources": [
+   4,
+   60,
+   61
+  ]
+ },
+ {
+  "n": 9,
   "slug": "art",
   "title": "The booth as a studio",
   "short": "Artists got into the photo booth almost as soon as it reached Paris. The Surrealists liked that nobody was behind the camera. Andy Warhol liked that it made the same picture again and again. Since then it has had museum shows of its own.",
@@ -139,13 +165,30 @@
    13,
    16,
    39,
-   57,
-   58,
-   59
+   62,
+   63,
+   64
   ]
  },
  {
-  "n": 8,
+  "n": 10,
+  "slug": "screen",
+  "title": "Ready for its close-up",
+  "short": "Directors love a photo booth. It's a tiny set with its own lighting, and it hands you a prop. The best known booth film of all had a forerunner almost nobody has seen.",
+  "url": "https://photobooth.cold.fyi/screen/",
+  "words": 295,
+  "sources": [
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ]
+ },
+ {
+  "n": 11,
   "slug": "purikura",
   "title": "Purikura",
   "short": "In 1995 a Japanese game company put a photo booth in arcades that printed your picture as a sheet of stickers. Within two years there were about 45,000 of them. It's the one branch of the photo booth that never went away, and most of what a phone camera does to a face was tried there first.",
@@ -154,30 +197,6 @@
   "sources": [
    3,
    5,
-   60,
-   61,
-   62,
-   63,
-   64,
-   65,
-   66,
-   67,
-   68,
-   69
-  ]
- },
- {
-  "n": 9,
-  "slug": "digital",
-  "title": "Weddings, malls and four cuts",
-  "short": "The chemical booth nearly vanished around 2000. The photo booth didn't. It turned into a camera and a printer on a stand at weddings, then into whole shops in Seoul where the booth is the entire business.",
-  "url": "https://photobooth.cold.fyi/digital/",
-  "words": 525,
-  "sources": [
-   5,
-   48,
-   70,
-   71,
    72,
    73,
    74,
@@ -187,13 +206,51 @@
    78,
    79,
    80,
-   81,
-   82,
-   83
+   81
   ]
  },
  {
-  "n": 10,
+  "n": 12,
+  "slug": "digital",
+  "title": "Weddings, malls and four cuts",
+  "short": "The chemical booth nearly vanished around 2000. The photo booth didn't. It turned into a camera and a printer on a stand at weddings, then into whole shops in Seoul where the booth is the entire business.",
+  "url": "https://photobooth.cold.fyi/digital/",
+  "words": 525,
+  "sources": [
+   5,
+   51,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "app",
+  "title": "The booth in your laptop",
+  "short": "On October 12, 2005, Apple put a camera in a computer and an app beside it called Photo Booth. It flashed the screen and bent your face. It was a selfie camera before there was a word for one.",
+  "url": "https://photobooth.cold.fyi/app/",
+  "words": 232,
+  "sources": [
+   96,
+   97,
+   98,
+   99
+  ]
+ },
+ {
+  "n": 14,
   "slug": "saving",
   "title": "The people saving the old ones",
   "short": "There are a few hundred working chemical photo booths left on earth. The paper they need was made in one factory in Russia. A small, stubborn group of technicians, most of whom taught themselves, are the only reason any still run.",
@@ -206,19 +263,34 @@
    29,
    37,
    38,
-   48,
-   84,
-   85,
-   86,
-   87,
-   88,
-   89,
-   90,
-   91
+   51,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107
   ]
  },
  {
-  "n": 11,
+  "n": 15,
+  "slug": "buy",
+  "title": "Buying one",
+  "short": "A restored chemical booth sells for somewhere around $20,000 to $35,000. It weighs close to half a ton, it needs feeding with chemicals, and one of the best known restorers has stopped selling them.",
+  "url": "https://photobooth.cold.fyi/buy/",
+  "words": 335,
+  "sources": [
+   108,
+   109,
+   110,
+   111,
+   112
+  ]
+ },
+ {
+  "n": 16,
   "slug": "keeping",
   "title": "Keeping a strip",
   "short": "A black-and-white chemical strip is a real silver photograph and can outlast you. A color strip from a digital booth is dye on paper and is more delicate. Either way: let it dry, keep it out of the sun, don't laminate it, and scan it.",
@@ -229,33 +301,33 @@
    25,
    30,
    34,
-   92,
-   93,
-   94,
-   95,
-   96,
-   97
+   113,
+   114,
+   115,
+   116,
+   117,
+   118
   ]
  },
  {
-  "n": 12,
+  "n": 17,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "A French novelist spent a year collecting torn-up booth photos of one stranger, and it became a film. The inventor of the four-pose strip is also credited with the claw machine. And a state fair booth lies about how slow it is.",
   "url": "https://photobooth.cold.fyi/odd/",
-  "words": 449,
+  "words": 436,
   "sources": [
    9,
    12,
    15,
    18,
    22,
-   55,
-   57,
-   91,
-   98,
-   99,
-   100
+   58,
+   62,
+   107,
+   119,
+   120,
+   121
   ]
  }
 ]

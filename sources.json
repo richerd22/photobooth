@@ -235,366 +235,492 @@
  },
  {
   "n": 40,
+  "key": "pho-goldberg",
+  "title": "The New York Times: A portrait studio of one's own (2003), via Photobooth.net",
+  "url": "http://www.photobooth.net/in_print/newspapers.php?newspaperID=22"
+ },
+ {
+  "n": 41,
+  "key": "pho-hines",
+  "title": "Babbette Hines: Photobooth, publisher's description",
+  "url": "https://www.abebooks.com/9781568983813/Photobooth-Hines-Babbette-Preface-Lawrence-1568983816/plp"
+ },
+ {
+  "n": 42,
+  "key": "pho-genbank",
+  "title": "GenealogyBank: Photo booths, a short history",
+  "url": "https://www.genealogybank.com/blog/photo-booths-a-short-history.html"
+ },
+ {
+  "n": 43,
   "key": "pho-atlaspass",
   "title": "Atlas Obscura: The history of passport photos",
   "url": "https://www.atlasobscura.com/articles/passport-photos-history-development-regulation-mugshots"
  },
  {
-  "n": 41,
+  "n": 44,
   "key": "pho-endole",
   "title": "Endole: Photo-Me by ME",
   "url": "https://open.endole.co.uk/insight/brand/247700-photo-me-by-me"
  },
  {
-  "n": 42,
+  "n": 45,
   "key": "pho-wme",
   "title": "Wikipedia: ME Group",
   "url": "https://en.wikipedia.org/wiki/ME_Group"
  },
  {
-  "n": 43,
+  "n": 46,
   "key": "pho-vtme",
   "title": "Vending Times: ME Group expands photobooths, laundry machines and more (2023)",
   "url": "https://www.vendingtimes.com/news/me-group-expands-photobooths-laundry-machines-more/"
  },
  {
-  "n": 44,
+  "n": 47,
   "key": "pho-govphot",
   "title": "GOV.UK: Passport photos, guidance for photographers",
   "url": "https://www.gov.uk/government/publications/passport-photos-guide-for-photographers/guidance-for-photographers"
  },
  {
-  "n": 45,
+  "n": 48,
   "key": "pho-megroup",
   "title": "ME Group: Services",
   "url": "https://me-group.com/me-group-services/"
  },
  {
-  "n": 46,
+  "n": 49,
   "key": "pho-fstop",
   "title": "Fstoppers: Why passport photo rules are so strict",
   "url": "https://fstoppers.com/portraits/why-passport-photo-rules-are-so-strict-biometric-science-boring-picture-904381"
  },
  {
-  "n": 47,
+  "n": 50,
   "key": "pho-govdig",
   "title": "GOV.UK: Get a passport photo, digital photos",
   "url": "https://www.gov.uk/photos-for-passports/digital-photo-rules"
  },
  {
-  "n": 48,
+  "n": 51,
   "key": "pho-nbc",
   "title": "NBC News: The photo booth is turning 100. Meet the people keeping it alive",
   "url": "https://www.nbcnews.com/news/us-news/photo-booth-turning-100-meet-people-keeping-alive-rcna184424"
  },
  {
-  "n": 49,
+  "n": 52,
   "key": "pho-rmit",
   "title": "RMIT University: When the photobooth debuted 100 years ago, it didn't have a curtain",
   "url": "https://www.rmit.edu.au/news/media-releases-and-expert-comments/2026/sep/photobooth-100-years"
  },
  {
-  "n": 50,
+  "n": 53,
   "key": "pho-aol",
   "title": "The Independent via AOL: How young people fell in love with old-school photo booths",
   "url": "https://www.aol.com/articles/snap-happy-young-people-fell-053219841.html"
  },
  {
-  "n": 51,
+  "n": 54,
   "key": "pho-octane",
   "title": "Octane: The photo booth",
   "url": "https://www.magzter.com/stories/automotive/Octane/THE-PHOTO-BOOTH"
  },
  {
-  "n": 52,
+  "n": 55,
   "key": "pho-time53",
   "title": "Time: Gay pride in the 1950s, the photo booth as a safe space",
   "url": "https://time.com/3394483/gay-pride-in-the-1950s-the-photo-booth-as-a-safe-space"
  },
  {
-  "n": 53,
+  "n": 56,
   "key": "pho-uscpic",
   "title": "University of Southern California: Two men in a photo booth, about 1950 to 1953",
   "url": "https://scalar.usc.edu/works/history_of_photography_in_usc_libraries_collections/butch-wagner-and-edgar-sandifer"
  },
  {
-  "n": 54,
+  "n": 57,
   "key": "pho-week",
   "title": "The Week: Why photo booths are enjoying a revival",
   "url": "https://theweek.com/uk/culture-life/why-photo-booths-are-enjoying-a-revival"
  },
  {
-  "n": 55,
+  "n": 58,
   "key": "pho-euronews",
   "title": "Euronews: The magic and mystery of old photo booths (2026)",
   "url": "https://www.euronews.com/culture/2026/07/08/once-the-curtain-is-drawn-freedom-is-absolute-the-magic-and-mystery-of-old-photo-booths"
  },
  {
-  "n": 56,
+  "n": 59,
   "key": "pho-genea",
   "title": "GenealogyBank: Photo booths, a short history",
   "url": "https://blog.genealogybank.com/?p=99326"
  },
  {
-  "n": 57,
+  "n": 60,
+  "key": "pho-inquirer",
+  "title": "The Philadelphia Inquirer: The old photo booth snaps with new popularity (2011)",
+  "url": "https://www.inquirer.com/philly/living/20110413_The_old_photo_booth_snaps_with_new_popularity.html"
+ },
+ {
+  "n": 61,
+  "key": "pho-thumbtack",
+  "title": "Thumbtack: Photo booths, the original selfie",
+  "url": "https://www.thumbtack.com/blog/photo-booths-the-original-selfie/"
+ },
+ {
+  "n": 62,
   "key": "pho-slate",
   "title": "Slate.fr: La fabuleuse histoire du Photomaton",
   "url": "https://www.slate.fr/story/160564/histoire-merveilleuse-photomaton"
  },
  {
-  "n": 58,
+  "n": 63,
   "key": "pho-artdaily",
   "title": "Artdaily: Photo Booth Art at Kunst Haus Wien",
   "url": "https://artdaily.com/news/59884/Photo-Booth-Art--The-Aesthetics-behind-the-Curtain--from-the-Surrealists-to-Rainer-and-Warhol-at-Kunst-Haus-Wien"
  },
  {
-  "n": 59,
+  "n": 64,
   "key": "pho-artblart2",
   "title": "Art Blart: Behind the Curtain, Musee de l'Elysee, Lausanne",
   "url": "https://artblart.com/2012/05/18/"
  },
  {
-  "n": 60,
+  "n": 65,
+  "key": "pho-pbmovies",
+  "title": "Photobooth.net: Photobooths in movies and TV",
+  "url": "https://www.photobooth.net/movies_tv/"
+ },
+ {
+  "n": 66,
+  "key": "pho-pbblog",
+  "title": "Photobooth.net: Movies archive",
+  "url": "https://www.photobooth.net/archive/category/movies"
+ },
+ {
+  "n": 67,
+  "key": "pho-pbband",
+  "title": "Photobooth.net: The Band Wagon (2008)",
+  "url": "https://www.photobooth.net/archive/2008/11"
+ },
+ {
+  "n": 68,
+  "key": "pho-pbsuper",
+  "title": "Photobooth.net: Superman III",
+  "url": "https://www.photobooth.net/movies_tv/index.php?movieID=30"
+ },
+ {
+  "n": 69,
+  "key": "pho-pbwenders",
+  "title": "Photobooth.net: Wim Wenders and the photobooth",
+  "url": "https://www.photobooth.net/archive/category/movies/page/5"
+ },
+ {
+  "n": 70,
+  "key": "pho-pbrepair",
+  "title": "Photobooth.net: Der Fotomatonreparateur",
+  "url": "https://www.photobooth.net/archive/category/movies/page/6"
+ },
+ {
+  "n": 71,
+  "key": "pho-pbkills",
+  "title": "Photobooth.net: The Kills (2009)",
+  "url": "https://www.photobooth.net/page/25"
+ },
+ {
+  "n": 72,
   "key": "pho-nippon",
   "title": "Nippon.com: Purikura",
   "url": "https://www.nippon.com/articles/-/19469"
  },
  {
-  "n": 61,
+  "n": 73,
   "key": "pho-guidable",
   "title": "Guidable: Purikura, the story behind the Japanese photo booths",
   "url": "https://guidable.co/?p=114483"
  },
  {
-  "n": 62,
+  "n": 74,
   "key": "pho-taipei",
   "title": "Taipei Times (AFP): Surviving selfies, Japan's purikura photo booths cling on",
   "url": "https://taipeitimes.com/News/biz/archives/2020/08/02/2003740964"
  },
  {
-  "n": 63,
+  "n": 75,
   "key": "pho-tf",
   "title": "Taylor & Francis: Purikura as visual archiving among Japanese schoolgirls (abstract)",
   "url": "https://www.taylorfrancis.com/books/9780203884317/chapters/10.4324/9780203884317-9"
  },
  {
-  "n": 64,
+  "n": 76,
   "key": "pho-ono",
   "title": "PhotoGuide Japan: Print Club, by Philbert Ono (1997)",
   "url": "https://photoguide.jp/txt/Print_Club"
  },
  {
-  "n": 65,
+  "n": 77,
   "key": "pho-malay",
   "title": "Malay Mail (AFP): Japan's purikura photo booths cling on",
   "url": "https://www.malaymail.com/news/life/2020/07/30/surviving-selfies-japans-purikura-photo-booths-cling-on/1889639"
  },
  {
-  "n": 66,
+  "n": 78,
   "key": "pho-jiji",
   "title": "The Nation (Jiji Press): Purikura photo sticker machines evolving 30 years on",
   "url": "https://www.nationthailand.com/news/world/40055882"
  },
  {
-  "n": 67,
+  "n": 79,
   "key": "pho-scmp",
   "title": "South China Morning Post: The humble photo booth is still loved",
   "url": "https://scmp.com/lifestyle/entertainment/article/3095758/humble-photo-booth-still-loved-forget-selfie-purikura"
  },
  {
-  "n": 68,
+  "n": 80,
   "key": "pho-segafandom",
   "title": "Sega Wiki: Print Club",
   "url": "https://sega.fandom.com/wiki/Print_Club"
  },
  {
-  "n": 69,
+  "n": 81,
   "key": "pho-sora",
   "title": "SoraNews24: A history of Japanese schoolgirls' purikura trends",
   "url": "https://soranews24.com/2021/08/19/a-history-of-japanese-schoolgirls-purikura-sticker-booth-trends/"
  },
  {
-  "n": 70,
+  "n": 82,
   "key": "pho-ipi",
   "title": "Image Permanence Institute: Digital print preservation guide (PDF)",
   "url": "https://s3.cad.rit.edu/ipi-assets/publications/dp3_guide.pdf"
  },
  {
-  "n": 71,
+  "n": 83,
   "key": "pho-nedcc",
   "title": "Northeast Document Conservation Center: Creating long-lasting inkjet prints",
   "url": "https://www.nedcc.org/free-resources/preservation-leaflets/5.-photographs/5.4-creating-long-lasting-inkjet-prints"
  },
  {
-  "n": 72,
+  "n": 84,
   "key": "pho-ibis",
   "title": "IBISWorld: Photo booth rental in the US",
   "url": "https://www.ibisworld.com/united-states/industry/photo-booth-rental/6370"
  },
  {
-  "n": 73,
+  "n": 85,
   "key": "pho-bridebook",
   "title": "Bridebook: Wedding photo booth hire",
   "url": "https://bridebook.com/uk/article/wedding-photo-booth-hire"
  },
  {
-  "n": 74,
+  "n": 86,
   "key": "pho-mordor",
   "title": "Mordor Intelligence: Photo booth market",
   "url": "https://www.mordorintelligence.com/industry-reports/photo-booth-market"
  },
  {
-  "n": 75,
+  "n": 87,
   "key": "pho-easy",
   "title": "Easy Weddings: What you need to know about hiring a photo booth",
   "url": "https://www.easyweddings.com.au/articles/photo-booth/"
  },
  {
-  "n": 76,
+  "n": 88,
   "key": "pho-koreadaily",
   "title": "Korea JoongAng Daily: Why photo booths are so popular in Korea",
   "url": "https://en.koreadaily.com/?p=17565"
  },
  {
-  "n": 77,
+  "n": 89,
   "key": "pho-kherald",
   "title": "The Korea Herald: With tiny photos, Koreans turn moments into memories",
   "url": "https://www.koreaherald.com/article/10503226"
  },
  {
-  "n": 78,
+  "n": 90,
   "key": "pho-kherald2",
   "title": "The Korea Herald: Self-service instant photo studios (2023)",
   "url": "https://www.koreaherald.com/view.php?ud=20230406000822"
  },
  {
-  "n": 79,
+  "n": 91,
   "key": "pho-sbs",
   "title": "SBS Korean: A retro trend from Korea is a hit in Australia",
   "url": "https://www.sbs.com.au/language/korean/en/article/making-memories-retro-trend-from-korea-a-hit-among-australias-digital-savvy-youth/t7wm2kf6k"
  },
  {
-  "n": 80,
+  "n": 92,
   "key": "pho-ann",
   "title": "Asia News Network: Instant photos make comeback in South Korea",
   "url": "https://asianews.network/instant-photos-make-comeback-in-south-korea"
  },
  {
-  "n": 81,
+  "n": 93,
   "key": "pho-bizhankook",
   "title": "Bizhankook: The self-photo studio boom cools",
   "url": "https://en.bizhankook.com/articles/29706.html"
  },
  {
-  "n": 82,
+  "n": 94,
   "key": "pho-asiae",
   "title": "Asia Economy: Now there are more shops than customers (2026)",
   "url": "https://www.asiae.co.kr/en/article/2026021709433718191"
  },
  {
-  "n": 83,
+  "n": 95,
   "key": "pho-koreadaily2",
   "title": "Korea Daily: Hallyu-fueled K-photo booths are gaining popularity",
   "url": "https://en.koreadaily.com/?p=36275"
  },
  {
-  "n": 84,
+  "n": 96,
+  "key": "pho-phys",
+  "title": "Phys.org: Apple introduces the new iMac G5 (October 2005)",
+  "url": "https://phys.org/news/2005-10-apple-imac-g5.pdf"
+ },
+ {
+  "n": 97,
+  "key": "pho-wapp",
+  "title": "Wikipedia: Photo Booth (software)",
+  "url": "https://en.wikipedia.org/wiki/Photo_Booth"
+ },
+ {
+  "n": 98,
+  "key": "pho-tidbits",
+  "title": "TidBITS: Photo Booth and its rivals (2005)",
+  "url": "https://tidbits.com/?p=8319"
+ },
+ {
+  "n": 99,
+  "key": "pho-oreilly",
+  "title": "O'Reilly: Photo Booth, from a Mac OS X manual",
+  "url": "https://www.oreilly.com/library/view/mac-os-x/9780596529529/ch10s22.html"
+ },
+ {
+  "n": 100,
   "key": "pho-autophoto",
   "title": "Autophoto: About",
   "url": "https://www.autophoto.org/about"
  },
  {
-  "n": 85,
+  "n": 101,
   "key": "pho-fotoautomat",
   "title": "Fotoautomat: Restoring and maintaining vintage photobooths",
   "url": "https://fotoautomat.fr/en/"
  },
  {
-  "n": 86,
+  "n": 102,
   "key": "pho-nwex",
   "title": "Northwest Examiner: Hoxton Hotel hosts rare old-time photo booth (2026)",
   "url": "https://nwexaminer.com/p/hoxton-hotel-hosts-rare-old-time"
  },
  {
-  "n": 87,
+  "n": 103,
   "key": "pho-repair",
   "title": "Repair World Magazine: Long live the photo booth",
   "url": "https://repairmag.substack.com/p/long-live-the-photo-booth"
  },
  {
-  "n": 88,
+  "n": 104,
   "key": "pho-merino",
   "title": "Kulturspace: The vintage selfie, Berlin's Photoautomat booths",
   "url": "https://merino.squarespace.com/blog/photoautomat"
  },
  {
-  "n": 89,
+  "n": 105,
   "key": "pho-petapixel",
   "title": "PetaPixel: A vintage analog photo booth museum in New York (2025)",
   "url": "https://petapixel.com/2025/12/11/vintage-analog-photo-booth-museum-in-new-york-is-full-of-nostalgia"
  },
  {
-  "n": 90,
+  "n": 106,
   "key": "pho-wttw",
   "title": "WTTW: A Chicago studio of vintage photo booths (2026)",
   "url": "https://news.wttw.com/2026/02/20/vintage-photo-booth-studio-strip-club-pays-homage-analog-nostalgia"
  },
  {
-  "n": 91,
+  "n": 107,
   "key": "pho-pbnet",
   "title": "Photobooth.net: Photobooths in movies and TV - Amelie",
   "url": "https://www.photobooth.net/movies_tv/index.php?movieID=45"
  },
  {
-  "n": 92,
+  "n": 108,
+  "key": "pho-pixilated",
+  "title": "Pixilated: Vintage photo booth buying guide (2026)",
+  "url": "https://pixilated.com/blogs/main-blog/vintage-photo-booth-for-sale"
+ },
+ {
+  "n": 109,
+  "key": "pho-majestic",
+  "title": "Majestic Photobooth: Vintage photo booth for sale",
+  "url": "https://www.majesticphotobooth.com/blog/photo-booth-for-sale"
+ },
+ {
+  "n": 110,
+  "key": "pho-beacon",
+  "title": "Booth Beacon: Model 11 and Model 14 compared",
+  "url": "https://boothbeacon.org/blog/model-11-vs-model-14-auto-photo-vintage-booth-guide"
+ },
+ {
+  "n": 111,
+  "key": "pho-icp",
+  "title": "International Center of Photography: Model 11 analog photo booth",
+  "url": "https://www.icp.org/content/classic-model-11-analog-photo-booth"
+ },
+ {
+  "n": 112,
+  "key": "pho-classic",
+  "title": "Classic Photo Booth: Sales and repair",
+  "url": "https://www.classicphotobooth.net/photo-booth-sales/"
+ },
+ {
+  "n": 113,
   "key": "pho-fla",
   "title": "Florida Department of State, State Archives: Preserving photographs in scrapbooks",
   "url": "https://dos.fl.gov/library-archives/archives/preserve/scrapbooks/photos/"
  },
  {
-  "n": 93,
+  "n": 114,
   "key": "pho-photrio2",
   "title": "Photrio forum: Photo booth process",
   "url": "https://www.photrio.com/forum/threads/photo-booth-process.65552/"
  },
  {
-  "n": 94,
+  "n": 115,
   "key": "pho-shutterbug",
   "title": "Shutterbug: How long will your digital prints last?",
   "url": "https://shutterbug.com/node/372326"
  },
  {
-  "n": 95,
+  "n": 116,
   "key": "pho-diy",
   "title": "DIY Photography: Thermal printer photos and fading",
   "url": "https://www.diyphotography.net/tips-thermal-printer-camera-photos-fading/"
  },
  {
-  "n": 96,
+  "n": 117,
   "key": "pho-psap",
   "title": "University of Illinois Preservation Self-Assessment Program: Photographic prints",
   "url": "https://psap.library.illinois.edu/format-id-guide/photoprint"
  },
  {
-  "n": 97,
+  "n": 118,
   "key": "pho-slq",
   "title": "State Library of Queensland: Caring for your collections - digital prints (PDF)",
   "url": "https://content.slq.qld.gov.au/sites/default/files/Caring%20for%20your%20collections%20-%20Digital%20prints_2025.pdf"
  },
  {
-  "n": 98,
+  "n": 119,
   "key": "pho-konbini",
   "title": "Konbini: The unknown man of the photo booth who inspired Amelie",
   "url": "https://www.konbini.com/popculture/lhistoire-derriere-linconnu-du-photomaton-qui-a-inspire-nino-dans-amelie-poulain/"
  },
  {
-  "n": 99,
+  "n": 120,
   "key": "pho-antakly",
   "title": "Leila Antakly: Like Amelie Poulain",
   "url": "https://leila-antakly.squarespace.com/home/2019/11/20/like-amelie-poulain"
  },
  {
-  "n": 100,
+  "n": 121,
   "key": "pho-cw",
   "title": "Collectors Weekly: Photomatic photographs by Mutoscope",
   "url": "https://www.collectorsweekly.com/stories/18939-photomatic-photographs-by-mutoscope-coll"

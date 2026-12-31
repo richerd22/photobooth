@@ -2,19 +2,24 @@
 
 > An independent, cited guide to the photo booth: the 1925 Photomaton, how a chemical booth develops a strip with no film, why there are four poses, passport rules, Warhol, purikura, Korean four-cut shops, and the last few hundred analog booths.
 
-Independent cited field guide, 5,713 words, 100 sources, updated December 2026. Independent. Not affiliated with any maker, operator, museum, passport office or artist. General information. Passport photo rules differ by country and change.
+Independent cited field guide, 7,111 words, 121 sources, updated December 2026. Independent. Not affiliated with any maker, operator, museum, passport office or artist. General information. Passport photo rules differ by country and change.
 
 ## Sections
 - [Before the curtain](https://photobooth.cold.fyi/before/): People were trying to build a machine that took your picture for a coin from the 1880s. The early ones made a small portrait on a piece of tin, slowly and not very reliably, and needed a man standing next to them. The photo booth is the first one that could be left alone.
 - [The Photomaton](https://photobooth.cold.fyi/photomaton/): In September 1925 a Siberian immigrant opened a shop on Broadway with a machine that took eight pictures of you and gave them back in eight minutes for a quarter. A quarter of a million people came in the first six months. Eighteen months later he sold it for a million dollars.
 - [Inside the box](https://photobooth.cold.fyi/inside/): A chemical photo booth has no film and makes no negative. The lens puts your face straight onto a strip of photographic paper, and a mechanical arm carries that strip through a row of small tanks that develop it, dissolve the negative image and bring up a positive. Then it drops out of a slot, wet.
 - [Four poses](https://photobooth.cold.fyi/strip/): The first booths gave you eight pictures. The strip of four came in the 1930s and never left. For most of the 20th century nearly every chemical booth in the world came from one of two factories, one in Los Angeles and one in England.
+- [In case he didn't come back](https://photobooth.cold.fyi/war/): The photo booth's biggest years were the war years. Soldiers had their picture taken to leave behind, and the people they left had theirs taken to send. Within 20 years of the first booth there were more than 30,000 in the United States.
 - [The ID photo](https://photobooth.cold.fyi/passport/): The booth people remember is the one they went into for fun. The booth that paid the bills made passport pictures. It still does, and the rules it has to meet are now written for face-recognition software.
 - [Behind the curtain](https://photobooth.cold.fyi/curtain/): The first photo booths had no curtain. Once they got one, a booth became something new: a small private room, in public, with a camera and no photographer. For people who couldn't be photographed together anywhere else, that mattered more than the picture quality.
+- [When the curtain came off](https://photobooth.cold.fyi/naked/): Give people a private room with a camera in the middle of a department store, and some of them will take their clothes off. By the 1950s Woolworth's had started taking down the curtains.
 - [The booth as a studio](https://photobooth.cold.fyi/art/): Artists got into the photo booth almost as soon as it reached Paris. The Surrealists liked that nobody was behind the camera. Andy Warhol liked that it made the same picture again and again. Since then it has had museum shows of its own.
+- [Ready for its close-up](https://photobooth.cold.fyi/screen/): Directors love a photo booth. It's a tiny set with its own lighting, and it hands you a prop. The best known booth film of all had a forerunner almost nobody has seen.
 - [Purikura](https://photobooth.cold.fyi/purikura/): In 1995 a Japanese game company put a photo booth in arcades that printed your picture as a sheet of stickers. Within two years there were about 45,000 of them. It's the one branch of the photo booth that never went away, and most of what a phone camera does to a face was tried there first.
 - [Weddings, malls and four cuts](https://photobooth.cold.fyi/digital/): The chemical booth nearly vanished around 2000. The photo booth didn't. It turned into a camera and a printer on a stand at weddings, then into whole shops in Seoul where the booth is the entire business.
+- [The booth in your laptop](https://photobooth.cold.fyi/app/): On October 12, 2005, Apple put a camera in a computer and an app beside it called Photo Booth. It flashed the screen and bent your face. It was a selfie camera before there was a word for one.
 - [The people saving the old ones](https://photobooth.cold.fyi/saving/): There are a few hundred working chemical photo booths left on earth. The paper they need was made in one factory in Russia. A small, stubborn group of technicians, most of whom taught themselves, are the only reason any still run.
+- [Buying one](https://photobooth.cold.fyi/buy/): A restored chemical booth sells for somewhere around $20,000 to $35,000. It weighs close to half a ton, it needs feeding with chemicals, and one of the best known restorers has stopped selling them.
 - [Keeping a strip](https://photobooth.cold.fyi/keeping/): A black-and-white chemical strip is a real silver photograph and can outlast you. A color strip from a digital booth is dye on paper and is more delicate. Either way: let it dry, keep it out of the sun, don't laminate it, and scan it.
 - [The odd stuff](https://photobooth.cold.fyi/odd/): A French novelist spent a year collecting torn-up booth photos of one stranger, and it became a film. The inventor of the four-pose strip is also credited with the claw machine. And a state fair booth lies about how slow it is.
 
@@ -28,6 +33,9 @@ Independent cited field guide, 5,713 words, 100 sources, updated December 2026. 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://slot.cold.fyi/ - The Slot: how slot machines work
+- https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
+- https://encore.cold.fyi/ - The Encore: why bands leave and come back
 - https://claw.cold.fyi/ - The Claw: how claw machines work
 - https://jukebox.cold.fyi/ - The Jukebox: who owned the jukebox and who got paid
 - https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
