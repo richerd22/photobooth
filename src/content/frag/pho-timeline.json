@@ -70,6 +70,20 @@
   "source_url": "https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/"
  },
  {
+  "date": "1940",
+  "label": "The Voice-O-Graph",
+  "detail": "A booth that makes a record of you talking.",
+  "era": "Chemical",
+  "source_url": "https://www.pinrepair.com/arcade/voice.htm"
+ },
+ {
+  "date": "1941",
+  "label": "Camp Josepho",
+  "detail": "The inventor gives 110 acres to the Boy Scouts.",
+  "era": "Chemical",
+  "source_url": "https://blogs.timesofisrael.com/treasure-trove-the-original-selfie-machine-turns-100/"
+ },
+ {
   "date": "1942",
   "label": "The war",
   "detail": "Soldiers and the people they leave trade strips.",
@@ -112,6 +126,13 @@
   "source_url": "https://artblart.com/2012/05/18/"
  },
  {
+  "date": "1972",
+  "label": "Alan Adler",
+  "detail": "Buys into photo booths in Melbourne.",
+  "era": "Chemical",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Adler_(photo_booth_owner)"
+ },
+ {
   "date": "1982",
   "label": "The repairman",
   "detail": "A film about torn-up booth pictures is shown in Paris.",
@@ -124,6 +145,13 @@
   "detail": "Changes in a booth, and has to deal with the evidence.",
   "era": "Art",
   "source_url": "https://www.photobooth.net/movies_tv/index.php?movieID=30"
+ },
+ {
+  "date": "1985",
+  "label": "Liz Rideal",
+  "detail": "Starts 21 years of work in photo booths.",
+  "era": "Art",
+  "source_url": "https://lizrideal.com/photobooth/"
  },
  {
   "date": "1995-07",
@@ -182,6 +210,20 @@
   "source_url": "https://www.bruzz.be/en/culture/art-books/pictures-made-machine-2012-06-21"
  },
  {
+  "date": "2012-07-04",
+  "label": "Seven",
+  "detail": "The most people ever crammed into one.",
+  "era": "Digital",
+  "source_url": "https://guinnessworldrecords.com/world-records/103461-most-people-crammed-in-a-photo-booth"
+ },
+ {
+  "date": "2014-06",
+  "label": "Uncle Franklyn",
+  "detail": "The man in 445 booth portraits is identified.",
+  "era": "Revival",
+  "source_url": "https://www.huffingtonpost.com/2014/06/17/franklyn-swantek-identified-445-photo-booth-portraits_n_5503203.html"
+ },
+ {
   "date": "2017",
   "label": "Four cuts",
   "detail": "Life Four Cuts starts with one booth in Daegu.",
@@ -189,11 +231,39 @@
   "source_url": "https://en.koreadaily.com/?p=17565"
  },
  {
+  "date": "2018-05",
+  "label": "Ten days to leave",
+  "detail": "Melbourne saves its station photo booth.",
+  "era": "Revival",
+  "source_url": "https://thenewdaily.com.au/news/state/vic/2018/05/22/flinders-st-station-photo-booth/"
+ },
+ {
   "date": "2022",
   "label": "The paper stops",
   "detail": "War cuts off the Russian supply of booth paper.",
   "era": "Revival",
   "source_url": "https://www.nbcnews.com/news/us-news/photo-booth-turning-100-meet-people-keeping-alive-rcna184424"
+ },
+ {
+  "date": "2023",
+  "label": "Black Photobooth",
+  "detail": "An exhibition in Woodstock, New York.",
+  "era": "Art",
+  "source_url": "https://www.chronogram.com/arts/black-photobooth-at-cpw-through-june-4-18020388/"
+ },
+ {
+  "date": "2024-12-18",
+  "label": "Alan Adler dies",
+  "detail": "After 50 years with the same machines.",
+  "era": "Revival",
+  "source_url": "https://en.wikipedia.org/wiki/Alan_Adler_(photo_booth_owner)"
+ },
+ {
+  "date": "2025-05-01",
+  "label": "No more paper",
+  "detail": "Germany stops accepting printed passport photos.",
+  "era": "Digital",
+  "source_url": "https://stadt.muenchen.de/en-old/info/digital-passport-photos.html"
  },
  {
   "date": "2025-08",

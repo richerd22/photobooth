@@ -6,6 +6,12 @@
   "source_url": "https://www.easyweddings.com.au/articles/photo-booth/"
  },
  {
+  "term": "AI photo booth",
+  "definition": "A booth that takes one photo and generates a new picture from it.",
+  "section": "ai",
+  "source_url": "https://snapbar.com/ai-photo-booth"
+ },
+ {
   "term": "Analog booth",
   "definition": "A booth that develops paper in chemistry. Also called chemical or dip-and-dunk.",
   "section": "saving",
@@ -16,6 +22,12 @@
   "definition": "The Los Angeles company that built most American chemical booths.",
   "section": "strip",
   "source_url": "https://raccoon-herring-tcj3.squarespace.com/analog-photo-booth"
+ },
+ {
+  "term": "Celebrity frame",
+  "definition": "A photo strip with a star already on it and a space for you.",
+  "section": "idol",
+  "source_url": "https://www.koreatimes.co.kr/lifestyle/trends/20240910/more-than-just-a-pose-celebrity-photo-booths-capture-fans-hearts"
  },
  {
   "term": "Clearing bath",
@@ -70,6 +82,12 @@
   "definition": "The Auto-Photo booth after the Model 11, and the most common survivor.",
   "section": "buy",
   "source_url": "https://boothbeacon.org/blog/model-11-vs-model-14-auto-photo-vintage-booth-guide"
+ },
+ {
+  "term": "Morphing",
+  "definition": "Blending two faces into one picture that can pass for both people.",
+  "section": "morph",
+  "source_url": "https://www.verbraucherzentrale.de/node/108147"
  },
  {
   "term": "Neutral expression",
@@ -144,6 +162,12 @@
   "source_url": "https://manchesterinklink.com/my-life-in-a-photo-automat-4-different-poses-for-25%c2%a2/"
  },
  {
+  "term": "Test strip",
+  "definition": "The strip a technician takes of himself to see if the machine works.",
+  "section": "uncle",
+  "source_url": "https://rutgers.edu/news/identity-revealed-man-who-took-445-photobooth-portraits-over-30-years"
+ },
+ {
   "term": "Tintype",
   "definition": "A photograph made directly on a lacquered iron plate. Also called a ferrotype.",
   "section": "before",
@@ -160,5 +184,11 @@
   "definition": "A rival photo strip system sold through stores.",
   "section": "war",
   "source_url": "https://www.genealogybank.com/blog/photo-booths-a-short-history.html"
+ },
+ {
+  "term": "Voice-O-Graph",
+  "definition": "A coin-operated booth that recorded your voice on a disc.",
+  "section": "voice",
+  "source_url": "https://www.pinrepair.com/arcade/voice.htm"
  }
 ]

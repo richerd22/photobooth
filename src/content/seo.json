@@ -46,7 +46,19 @@
   "app": "Apple's Photo Booth app: when it came out, and why it's mirrored",
   "buy": "Vintage photo booth price: what one costs to buy and run",
   "tech": "Photo booth technician: what they do and how to become one",
-  "line": "Photo booth museum in New York, and why analog booths are back"
+  "line": "Photo booth museum in New York, and why analog booths are back",
+  "josepho": "Anatol Josepho after the Photomaton: what he did with $1 million",
+  "uncle": "445 portraits of a man: the photo booth mystery, solved",
+  "melbourne": "Alan Adler and the Flinders Street photo booth, Melbourne",
+  "seen": "Black Photobooth: portraits without a photographer",
+  "checker": "Why was my passport photo rejected? The checker and its bias",
+  "morph": "Morphed passport photos, and why Germany banned printed ones",
+  "diary": "Artists who used a photo booth for years: Liz Rideal and others",
+  "voice": "The Voice-O-Graph: the booth that recorded your voice",
+  "idol": "K-pop photo booth frames: how celebrity frames work",
+  "ai": "What is an AI photo booth? And the robot that draws you",
+  "pose": "How to take a good photo booth picture: poses, clothes, timing",
+  "rental": "Is a photo booth business worth it? Costs and what owners make"
  },
  "noticed": [
   [
@@ -160,6 +172,34 @@
   [
    "A guy was up to his elbows in the back of it",
    "/tech/#what-does-a-photo-booth-technician-do"
+  ],
+  [
+   "The same man in every one of them",
+   "/uncle/#who-took-445-photo-booth-pictures-of-himself"
+  ],
+  [
+   "It says my mouth is open and it isn't",
+   "/checker/#why-was-my-passport-photo-rejected"
+  ],
+  [
+   "They wouldn't take my printed photo",
+   "/morph/#can-you-still-use-a-photo-booth-in-germany"
+  ],
+  [
+   "All I got was my forehead",
+   "/pose/#how-should-you-sit"
+  ],
+  [
+   "There's a pop star in the frame with me",
+   "/idol/#what-is-a-celebrity-frame"
+  ],
+  [
+   "Somebody told me it's easy money",
+   "/rental/#how-much-do-photo-booth-owners-make"
+  ],
+  [
+   "A little record with my grandfather's voice on it",
+   "/voice/#what-was-the-voice-o-graph"
   ]
  ],
  "aliases": {
@@ -192,6 +232,19 @@
   "have-photo-booth-pictures-ever-leaked": "privacy hack data breach hama film",
   "is-there-a-photo-booth-museum": "museum new york autophoto",
   "what-does-a-photo-booth-technician-do": "repair fix job tech",
-  "why-are-photo-booths-popular-again": "gen z trend comeback revival"
+  "why-are-photo-booths-popular-again": "gen z trend comeback revival",
+  "who-took-445-photo-booth-pictures-of-himself": "mystery man franklyn swantek selfies",
+  "why-was-my-passport-photo-rejected": "rejected passport photo checker mouth open bias dark skin",
+  "what-is-a-morphed-passport-photo": "morphing face",
+  "can-you-still-use-a-photo-booth-in-germany": "germany passport photo digital pointid",
+  "how-should-you-sit": "poses pose tips photo booth",
+  "how-much-do-photo-booth-owners-make": "business income profit rental start",
+  "how-much-does-it-cost-to-start": "start photo booth business startup cost",
+  "who-was-alan-adler": "flinders street melbourne",
+  "what-was-the-voice-o-graph": "record booth voice recording jack white",
+  "what-is-a-celebrity-frame": "kpop idol frame photoism",
+  "what-is-an-ai-photo-booth": "artificial intelligence generated",
+  "how-many-people-can-you-fit-in-a-photo-booth": "world record most people",
+  "what-was-black-photobooth": "black americans african american portraits segregation"
  }
 }

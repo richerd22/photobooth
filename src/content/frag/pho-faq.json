@@ -73,5 +73,35 @@
   "q": "Is there a photo booth museum?",
   "a": "Several. Autophoto in New York opened on October 11, 2025, with seven working booths.",
   "section": "line"
+ },
+ {
+  "q": "Who was the man in 445 photo booth pictures?",
+  "a": "Franklyn Swantek, who ran a photo booth company in Michigan. His nephew recognized him in 2014.",
+  "section": "uncle"
+ },
+ {
+  "q": "Does Germany accept printed passport photos?",
+  "a": "No. Since May 1, 2025 they have to be taken digitally, in the office or by a certified provider.",
+  "section": "morph"
+ },
+ {
+  "q": "How do you take a good photo booth picture?",
+  "a": "Set the stool so your eyes are level with the line, sit back, wear something with contrast, and plan four poses before you pay.",
+  "section": "pose"
+ },
+ {
+  "q": "How many people can fit in a photo booth?",
+  "a": "The world record is seven, set in London in 2012.",
+  "section": "odd"
+ },
+ {
+  "q": "Is a photo booth rental business worth it?",
+  "a": "It's cheap to start and crowded. One owner took about two years to earn back her costs.",
+  "section": "rental"
+ },
+ {
+  "q": "What was a Voice-O-Graph?",
+  "a": "A 1940s booth that recorded your voice on a record you could mail.",
+  "section": "voice"
  }
 ]

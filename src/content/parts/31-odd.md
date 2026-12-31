@@ -31,3 +31,11 @@ John Lennon and Yoko Ono, and John and Jacqueline Kennedy, according to the gall
 ### Why does one booth claim to take six and a half minutes?
 
 Its owner would sooner you were pleasantly surprised. The chemical booths at the Minnesota State Fair take about three minutes, and the signs say six and a half.[^pho-strib] Thousands of people line up for them every year anyway, at $5 a strip.[^pho-strib]
+
+### How many people can you fit in a photo booth?
+
+Seven, officially. A team of contortionists did it at King's Cross station in London on July 4, 2012, for a stunt by the company that runs the booths. Everybody had to be an adult and at least five feet tall.[^pho-gwrbooth]
+
+A Japanese [sticker booth](/purikura/) is bigger. On New Year's Day 2009, 27 people got into one in San Francisco.[^pho-gwrpuri]
+
+The most sticker booths in one place was 40, in an arcade in Osaka in 2020.[^pho-gwrvenue]

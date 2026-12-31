@@ -8,6 +8,12 @@ Nobody has an exact count. The people who run them say fewer than 200.[^pho-auto
 
 Whichever number is right, it's a sliver of what there used to be.
 
+### Is the number going up?
+
+It seems to be. The founder of Fotoautomat, in Paris, told Euronews in July 2026 that only about 50 had been working 15 years earlier. He puts it at between 300 and 400 now.[^pho-euronews26]
+
+<figure class="fig"><svg viewBox="0 0 640 176" role="img" aria-label="Bar chart of working analog photo booths. About 50 around 2011, and between 300 and 400 in 2026."><text x="120" y="46" text-anchor="end">About 2011</text><rect x="134" y="20" width="48" height="38" fill="var(--paper2)" stroke="currentColor" stroke-width="2"/><text x="194" y="46">About 50</text><text x="120" y="104" text-anchor="end">2026</text><rect x="134" y="78" width="288" height="38" fill="var(--red)" stroke="currentColor" stroke-width="2"/><rect x="422" y="78" width="96" height="38" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5"/><text x="530" y="104">300 to 400</text><path d="M134 10V136" stroke="currentColor" stroke-width="2"/><text x="134" y="164">Working chemical booths</text></svg><figcaption>One restorer's estimates. Nobody is building new ones, so these are old machines brought back.</figcaption></figure>
+
 ### Why did the chemical booths disappear?
 
 Their owners converted them. A digital booth needs no chemistry, breaks down less and prints in seconds. The companies that ran the machines saw no reason to keep the tanks.[^pho-nbc]

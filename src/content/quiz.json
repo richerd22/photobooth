@@ -178,5 +178,53 @@
   "answer": 1,
   "why": "There isn't a school for it.",
   "section": "tech"
+ },
+ {
+  "q": "Why did Franklyn Swantek take 445 pictures of himself?",
+  "options": [
+   "He was a spy",
+   "He was testing the machines",
+   "He lost a bet",
+   "He was an actor"
+  ],
+  "answer": 1,
+  "why": "He ran a photo booth company in Michigan.",
+  "section": "uncle"
+ },
+ {
+  "q": "What did the inventor of the photo booth give to the Boy Scouts?",
+  "options": [
+   "A photo booth",
+   "A plane",
+   "Land for a camp",
+   "His patent"
+  ],
+  "answer": 2,
+  "why": "It was 110 acres, near Los Angeles.",
+  "section": "josepho"
+ },
+ {
+  "q": "What does a Voice-O-Graph make?",
+  "options": [
+   "A record",
+   "A photo",
+   "A phone call",
+   "A tape"
+  ],
+  "answer": 0,
+  "why": "It cut your voice into a six-inch disc.",
+  "section": "voice"
+ },
+ {
+  "q": "Why did Germany stop taking printed passport photos?",
+  "options": [
+   "To save paper",
+   "Morphed faces",
+   "Bad lighting",
+   "Lost envelopes"
+  ],
+  "answer": 1,
+  "why": "Two faces can be blended into one picture that passes for both.",
+  "section": "morph"
  }
 ]

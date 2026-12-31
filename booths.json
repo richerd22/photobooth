@@ -40,6 +40,14 @@
   "source_url": "https://www.printmag.com/featured/steven-heller-s-evolution-lights-camera/"
  },
  {
+  "name": "Voice-O-Graph",
+  "year": "1940",
+  "kind": "Sound",
+  "maker": "International Mutoscope",
+  "detail": "A booth for your voice. It cut a six-inch record.",
+  "source_url": "https://www.pinrepair.com/arcade/voice.htm"
+ },
+ {
   "name": "Auto-Photo Model 9",
   "year": "1940s",
   "kind": "Chemical",
@@ -126,5 +134,21 @@
   "maker": "LK Ventures",
   "detail": "Started as one unstaffed booth in Daegu. Now a shop format.",
   "source_url": "https://en.koreadaily.com/?p=17565"
+ },
+ {
+  "name": "AI booth",
+  "year": "2020s",
+  "kind": "Digital",
+  "maker": "Various",
+  "detail": "One photo in, an invented picture out.",
+  "source_url": "https://snapbar.com/ai-photo-booth"
+ },
+ {
+  "name": "Government photo station",
+  "year": "2025",
+  "kind": "Digital",
+  "maker": "German passport offices",
+  "detail": "Takes the picture and sends it straight to the desk.",
+  "source_url": "https://www.wiesbaden.de/en/vv/produkte/34/Information-Lichtbilder"
  }
 ]
